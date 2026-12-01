@@ -752,6 +752,183 @@
       color: #111;
     }
 
+    /* Safra 2026 Showcase */
+    .safra-panel {
+      padding: 28px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(16, 36, 32, 0.55), rgba(14, 18, 28, 0.92));
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      margin-bottom: 28px;
+    }
+    .safra-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .safra-card {
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(8, 12, 18, 0.78);
+      border: 1px solid rgba(52, 211, 153, 0.24);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .safra-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-emerald);
+    }
+    .safra-month {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.16);
+      color: var(--accent-emerald);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .safra-who {
+      font-family: 'Cinzel', serif;
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+    .safra-impact {
+      font-size: 0.81rem;
+      color: #cbd5e1;
+      line-height: 1.45;
+    }
+
+    .cohort-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+    .cohort-2026 {
+      background: rgba(52, 211, 153, 0.16);
+      color: var(--accent-emerald);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+    .cohort-2025 {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent-alliance);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+    }
+
+    /* Open Voting Voter Bar & Card Progress */
+    .voter-bar {
+      position: sticky;
+      top: 56px;
+      z-index: 45;
+      margin-bottom: 32px;
+      padding: 16px 22px;
+      border-radius: 18px;
+      background: rgba(12, 16, 26, 0.94);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-bright);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .voter-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .voter-select {
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: #080b12;
+      color: var(--gold-100);
+      border: 1px solid var(--gold-500);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      outline: none;
+    }
+    .voter-status {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--accent-emerald);
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+    }
+    .voter-status.warn {
+      color: var(--gold-300);
+      background: rgba(217, 164, 65, 0.14);
+      border-color: rgba(217, 164, 65, 0.32);
+    }
+
+    .vote-open-box {
+      padding: 12px 20px 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .vote-stats-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold-100);
+      margin-bottom: 6px;
+    }
+    .vote-bar-track {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+    .vote-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #d9a441, #f7d77e, #34d399);
+      transition: width 0.35s ease;
+    }
+    .voters-names {
+      margin-top: 6px;
+      min-height: 18px;
+      font-size: 0.73rem;
+      color: var(--text-muted);
+      overflow-wrap: anywhere;
+    }
+    .btn-vote-card {
+      padding: 7px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--gold-500);
+      background: rgba(217, 164, 65, 0.16);
+      color: var(--gold-100);
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .btn-vote-card:hover {
+      background: var(--gold-300);
+      color: #120e05;
+    }
+    .btn-vote-card.voted {
+      background: linear-gradient(135deg, #34d399, #059669);
+      border-color: #6ee7b7;
+      color: #041f17;
+    }
+
     /* Final Hall of Champions Summary */
     .finale-board {
       padding: 40px;
@@ -859,6 +1036,7 @@
     <nav class="nav-pills">
       <a class="nav-pill active" href="#abertura">Abertura</a>
       <a class="nav-pill" href="#estatisticas">Estatísticas &amp; Guanxi</a>
+      <a class="nav-pill" href="#safra2026">Safra 2026</a>
       <a class="nav-pill" href="#membros">14 Moradores</a>
       <a class="nav-pill" href="#cat-perola">1. Pérola</a>
       <a class="nav-pill" href="#cat-tragedia">2. Tragédias</a>
@@ -994,28 +1172,51 @@
         <div class="months-bars" id="months-chart"></div>
       </div>
 
+      <!-- Safra 2026: Quem Chegou Neste Ano -->
+      <div class="safra-panel" id="safra2026">
+        <div class="chart-title" style="margin-bottom:6px">
+          <span>🌱 Safra de Ouro 2026 — Os 7 Moradores que Chegaram Neste Ano!</span>
+          <span class="cohort-badge cohort-2026">7 Veteranos (2025) + 7 Novos (2026) = 14</span>
+        </div>
+        <p style="font-size:0.88rem;color:#cbd5e1;line-height:1.5">
+          Olha o impacto direto no gráfico acima: entre fevereiro e junho de 2026 desembarcaram <strong>7 novos moradores</strong> que, somados à Guarda Velha de 2025, fizeram a atividade da aliança quadruplicar para mais de 1.100 mensagens/mês!
+        </p>
+        <div class="safra-grid" id="safra-grid"></div>
+      </div>
+
       <!-- Cartão dos 14 Moradores -->
       <div class="roster-panel" id="membros">
         <div class="chart-title" style="margin-bottom:6px">
-          <span>🛡️ Família Goldfish 2026 — Os 14 Moradores Oficiais (Clique para abrir a ficha!)</span>
+          <span>🛡️ Família Goldfish — Os 14 Moradores Oficiais (Clique para abrir a ficha!)</span>
         </div>
         <p style="font-size:0.86rem;color:var(--text-muted)">
-          Todos os moradores ativos da nossa retrospectiva, sem deixar ninguém de fora
-          <span style="opacity:0.8">(+ um salve nostálgico ao ex-morador <strong>Kohat</strong>, que também fez parte da aliança durante 2026)</span>:
+          Identificados entre <strong style="color:#38bdf8">🛡️ Veteranos de 2025</strong> e <strong style="color:#34d399">🌱 Safra 2026</strong>
+          <span style="opacity:0.8">(+ um salve nostálgico ao ex-morador <strong>Kohat</strong>, que também morou na aliança em parte do ano)</span>:
         </p>
         <div class="roster-pills" id="roster-pills"></div>
         <div class="member-spotlight" id="member-spotlight"></div>
       </div>
     </section>
 
-    <!-- ATO III: ENVELOPES DOURADOS -->
+    <!-- ATO III: ENVELOPES DOURADOS & VOTAÇÃO ABERTA -->
     <section class="stage-section">
       <div class="section-header">
-        <div class="section-tag">Ato II • A Hora do Envelope Dourado</div>
-        <h2 class="section-title">Categorias Principais — Gala 2026</h2>
+        <div class="section-tag">Ato II • Votação Aberta &amp; Envelopes Dourados</div>
+        <h2 class="section-title">Categorias Oficiais — Gala 2026</h2>
         <p class="section-desc">
-          Clique nas imagens para ampliar em tela cheia na transmissão. Use <strong>"🥁 Rufar Tambores &amp; Revelar"</strong> para abrir o envelope eleito pelos dados, ou clique em <strong>"👑 Coroar na Call"</strong> em qualquer card se a galera decidir no voto ao vivo!
+          Selecione seu nome na barra abaixo e vote nos seus favoritos! A <strong>votação é aberta em tempo real</strong>: os votos e nomes aparecem direto nos cards, e o botão <strong>"🥁 Rufar Tambores &amp; Revelar"</strong> coroa o líder da votação!
         </p>
+      </div>
+
+      <div class="voter-bar" id="voter-bar">
+        <div class="voter-left">
+          <span style="font-weight:800;color:var(--gold-300);font-size:0.92rem">🗳️ Quem está votando?</span>
+          <select id="voter-select" class="voter-select" aria-label="Selecione seu nome de morador">
+            <option value="">— Selecione seu nick da Aliança —</option>
+          </select>
+          <span id="voter-hint" style="font-size:0.8rem;color:var(--text-muted)">1 voto por categoria (você pode mudar seu voto quando quiser!)</span>
+        </div>
+        <div id="voter-status" class="voter-status">🔄 Conectando urna...</div>
       </div>
 
       <div id="awards-container"></div>
@@ -1042,6 +1243,7 @@
     </div>
   </div>
 
+  <script src="supa-env.js"></script>
   <script>
     // =========================================================================
     // 1. DADOS REAIS DE 2026 EXTRAÍDOS DOS LOGS
@@ -1061,21 +1263,31 @@
       { m: 'Dez*', ali: 8, coa: 0, imgs: 1 }
     ];
 
+    const NEWCOMERS_2026 = [
+      { date: '08 Fev 2026', name: 'Lagartixa', desc: 'Abriu a safra 2026! Em abril já assumiu a deed Goldfish State Holdings, cravou 100 de Fé e virou Worgmaster.' },
+      { date: '17 Abr 2026', name: 'Pedruo', desc: 'Chegou oficializando moradia no Sul do Acre e, mesmo entrando em abril, terminou como o #1 mais falador do ano (1.861 msgs)!' },
+      { date: '02 Mai 2026', name: 'Adamastorum', desc: 'Chegou no início de maio trazendo os rituais sagrados de Fo e caminhões de 16k+ batatas doadas pro Calvos!' },
+      { date: '13 Mai 2026', name: 'Marikraft', desc: 'Entrou pra aliança em maio ("esqueceram de dar credenciais haha"), bateu 80 Ropemaking e brilhou como Phenomenal na Rift!' },
+      { date: '26 Mai 2026', name: 'Joaum', desc: 'Chegou no fim de maio e já incendiou o verão abatendo Dragão Negro, dominando a Rift Cadence e juntando Shards 100 QL!' },
+      { date: '29 Mai 2026', name: 'Sorium (Soso)', desc: 'Estreou bem no dia recorde do ano (29/05) e revolucionou a criação de cavalos com exemplares de 95 TP e Hell Horse 90 TP!' },
+      { date: '21 Jun 2026', name: 'Sryugen', desc: 'Fechou o pacote de reforços em junho trazendo carisma, fotos épicas no pôr do sol e o caso clássico das 2 nogueiras!' }
+    ];
+
     const MEMBERS = [
-      { name: 'Pedruo', handle: '@pedrohdias.', tot: 1861, ali: 1580, coa: 281, imgs: 184, rx: 272, title: '👑 Rei do Microfone, Fiscal de Guanxi, Corujão & Artesão da Supreme Saddle' },
-      { name: 'Jota7', handle: '@jotasete', tot: 1524, ali: 1125, coa: 399, imgs: 161, rx: 203, title: '🔱 Guild Master, Criador do Mapa Oficial & Vítima do Escorpião Sem Premium' },
-      { name: 'Calvos (CA Enemy)', handle: '@.calvs', tot: 1268, ali: 981, coa: 287, imgs: 242, rx: 274, title: '📸 Maior Paparazzi, 99 Fine Carpentry, Anfitrião do Agrofest & Receptor das Batatas do Adama' },
-      { name: 'Kaligola', handle: '@queestion', tot: 960, ali: 554, coa: 406, imgs: 88, rx: 94, title: '🏗️ Pilar Nº 1 do Coastal, Mestre 99 Leatherworking, 83+ Faith & Juiz do :guanxi_down:' },
-      { name: 'Lagartixa', handle: '@the.moonmoon', tot: 685, ali: 312, coa: 373, imgs: 23, rx: 99, title: '🦎 Senhora de Goldfish State Holdings, 100 Faith, Worgmaster & Saga da Bárbara Idosa' },
-      { name: 'Jarbas, O mão furada', handle: '@rodolfomaster', tot: 446, ali: 222, coa: 224, imgs: 16, rx: 69, title: '⚖️ Equilíbrio Perfeito (222 Aliança / 224 Coastal), Navegador Sem Bússola & Fã de Esquilos' },
-      { name: 'Joaum', handle: '@jojoaoberserk', tot: 346, ali: 346, coa: 0, imgs: 166, rx: 139, title: '🐉 Abatedor de Dragão Negro, Fenômeno da Rift Cadence & Senhor dos Shards 100 QL' },
-      { name: 'Marikraft (Marikai)', handle: '@.marikaiofc', tot: 305, ali: 305, coa: 0, imgs: 7, rx: 25, title: '🪢 Mestre 80 Ropemaking, Fenômeno na Rift & Dona da Cama Invadida pelo Rogerinho' },
-      { name: 'Sorium (Soso)', handle: '@greicyfer', tot: 255, ali: 255, coa: 0, imgs: 35, rx: 60, title: '🐎 Rainha da Genética (95 TP & 90 TP Hell Horse), Saga das Calcinhas na Mudança IRL & Fã de Sandy & Junior' },
-      { name: 'Adamastorum (Adama)', handle: '@alacrane', tot: 230, ali: 230, coa: 0, imgs: 28, rx: 34, title: '🥔 Grande Doador das 16k+ Batatas pro Calvos, Abençoado do Holy Crop & Mestre de Fo' },
-      { name: 'Zoccal Mono Bird', handle: '@murilozoccal', tot: 212, ali: 180, coa: 32, imgs: 14, rx: 28, title: '⚒️ 50 Weapon Smithing "SOLO" em Jackal (patrocinado pelos duendes invisíveis da aliança kkkk)' },
-      { name: 'Deadi', handle: '@_souldier', tot: 137, ali: 49, coa: 88, imgs: 7, rx: 9, title: '🇵🇹 Chefe do Marretaum, Criador do "Lost Time Lake" (:guanxi_down:) & "Ai piquei me!!!"' },
-      { name: 'Sryugen (Yugen Onegai)', handle: '@sr.ygn', tot: 70, ali: 70, coa: 0, imgs: 5, rx: 11, title: '🌅 Cortador Oficial de 2 Walnuts, "Mim dê mamãe Sorium" & Feliz no Pouco (30 Body Strength)' },
-      { name: 'Tavivo', handle: '@tavivo', tot: 31, ali: 31, coa: 0, imgs: 4, rx: 4, title: '🐕 Domador do Rogerinho Fantasma, Dorminhoco a 3 FPS & Dependente Oficial do Mapa Yaga' }
+      { name: 'Pedruo', voterKey: 'Pedruo', is2026: true, since: 'Abr/2026', handle: '@pedrohdias.', tot: 1861, ali: 1580, coa: 281, imgs: 184, rx: 272, title: '👑 Rei do Microfone, Fiscal de Guanxi, Corujão & Artesão da Supreme Saddle' },
+      { name: 'Jota7', voterKey: 'Jota7', is2026: false, since: 'Abr/2025', handle: '@jotasete', tot: 1524, ali: 1125, coa: 399, imgs: 161, rx: 203, title: '🔱 Guild Master, Criador do Mapa Oficial & Vítima do Escorpião Sem Premium' },
+      { name: 'Calvos (CA Enemy)', voterKey: 'Calvos', is2026: false, since: 'Jun/2025', handle: '@.calvs', tot: 1268, ali: 981, coa: 287, imgs: 242, rx: 274, title: '📸 Maior Paparazzi, 99 Fine Carpentry, Anfitrião do Agrofest & Receptor das Batatas do Adama' },
+      { name: 'Kaligola', voterKey: 'Kaligola', is2026: false, since: 'Abr/2025', handle: '@queestion', tot: 960, ali: 554, coa: 406, imgs: 88, rx: 94, title: '🏗️ Pilar Nº 1 do Coastal, Mestre 99 Leatherworking, 83+ Faith & Juiz do :guanxi_down:' },
+      { name: 'Lagartixa', voterKey: 'Lagartixa', is2026: true, since: 'Fev/2026', handle: '@the.moonmoon', tot: 685, ali: 312, coa: 373, imgs: 23, rx: 99, title: '🦎 Senhora de Goldfish State Holdings, 100 Faith, Worgmaster & Saga da Bárbara Idosa' },
+      { name: 'Jarbas, O mão furada', voterKey: 'Jarbas', is2026: false, since: 'Mai/2025', handle: '@rodolfomaster', tot: 446, ali: 222, coa: 224, imgs: 16, rx: 69, title: '⚖️ Equilíbrio Perfeito (222 Aliança / 224 Coastal), Navegador Sem Bússola & Fã de Esquilos' },
+      { name: 'Joaum', voterKey: 'Joaum', is2026: true, since: 'Mai/2026', handle: '@jojoaoberserk', tot: 346, ali: 346, coa: 0, imgs: 166, rx: 139, title: '🐉 Abatedor de Dragão Negro, Fenômeno da Rift Cadence & Senhor dos Shards 100 QL' },
+      { name: 'Marikraft (Marikai)', voterKey: 'Marikraft', is2026: true, since: 'Mai/2026', handle: '@.marikaiofc', tot: 305, ali: 305, coa: 0, imgs: 7, rx: 25, title: '🪢 Mestre 80 Ropemaking, Fenômeno na Rift & Dona da Cama Invadida pelo Rogerinho' },
+      { name: 'Sorium (Soso)', voterKey: 'Sorium', is2026: true, since: 'Mai/2026', handle: '@greicyfer', tot: 255, ali: 255, coa: 0, imgs: 35, rx: 60, title: '🐎 Rainha da Genética (95 TP & 90 TP Hell Horse), Saga das Calcinhas na Mudança IRL & Fã de Sandy & Junior' },
+      { name: 'Adamastorum (Adama)', voterKey: 'Adamastorum', is2026: true, since: 'Mai/2026', handle: '@alacrane', tot: 230, ali: 230, coa: 0, imgs: 28, rx: 34, title: '🥔 Grande Doador das 16k+ Batatas pro Calvos, Abençoado do Holy Crop & Mestre de Fo' },
+      { name: 'Zoccal Mono Bird', voterKey: 'Zoccal', is2026: false, since: 'Abr/2025', handle: '@murilozoccal', tot: 212, ali: 180, coa: 32, imgs: 14, rx: 28, title: '⚒️ 50 Weapon Smithing "SOLO" em Jackal (patrocinado pelos duendes invisíveis da aliança kkkk)' },
+      { name: 'Deadi', voterKey: 'Deadi', is2026: false, since: 'Mai/2025', handle: '@_souldier', tot: 137, ali: 49, coa: 88, imgs: 7, rx: 9, title: '🇵🇹 Chefe do Marretaum, Criador do "Lost Time Lake" (:guanxi_down:) & "Ai piquei me!!!"' },
+      { name: 'Sryugen (Yugen Onegai)', voterKey: 'Sryugen', is2026: true, since: 'Jun/2026', handle: '@sr.ygn', tot: 70, ali: 70, coa: 0, imgs: 5, rx: 11, title: '🌅 Cortador Oficial de 2 Walnuts, "Mim dê mamãe Sorium" & Feliz no Pouco (30 Body Strength)' },
+      { name: 'Tavivo', voterKey: 'Tavivo', is2026: false, since: 'Jul/2025', handle: '@tavivo', tot: 31, ali: 31, coa: 0, imgs: 4, rx: 4, title: '🐕 Domador do Rogerinho Fantasma, Dorminhoco a 3 FPS & Dependente Oficial do Mapa Yaga' }
     ];
 
     const AWARDS = [
@@ -1464,6 +1676,180 @@
       }).join('');
     }
 
+    // =========================================================================
+    // 2.5 CONEXÃO SUPABASE — VOTAÇÃO ABERTA EM TEMPO REAL (wurm-guild)
+    // =========================================================================
+    const VOTER_NAME_KEY = 'goldfish_gala_voter_name_v1';
+    const VOTER_TOKEN_KEY = 'goldfish_gala_voter_token_v1';
+
+    let currentVoter = localStorage.getItem(VOTER_NAME_KEY) || '';
+    let voterToken = localStorage.getItem(VOTER_TOKEN_KEY) || '';
+    if (!voterToken) {
+      voterToken = (crypto.randomUUID ? crypto.randomUUID() : ('tok_' + Math.random().toString(36).slice(2) + Date.now()));
+      try { localStorage.setItem(VOTER_TOKEN_KEY, voterToken); } catch (_) {}
+    }
+
+    // Mapa category_id -> Array de { nominee_index, voter_name }
+    let liveVotesByCat = {};
+    let supaConfig = { url: '', key: '', ready: false };
+
+    async function initSupabaseConnection() {
+      const statusEl = document.getElementById('voter-status');
+      try {
+        if (window.__GALA_SUPA__ && window.__GALA_SUPA__.url && window.__GALA_SUPA__.key) {
+          supaConfig.url = window.__GALA_SUPA__.url.replace(/\/$/, '');
+          supaConfig.key = window.__GALA_SUPA__.key;
+        } else {
+          // Fallback automático: descobre a chave pública anon no bundle principal do mesmo domínio
+          const htmlRes = await fetch('/');
+          if (htmlRes.ok) {
+            const html = await htmlRes.text();
+            const m = html.match(/\/assets\/[^"'\s>]+\.js/);
+            if (m) {
+              const jsText = await (await fetch(m[0])).text();
+              const tokens = jsText.match(/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\.[a-zA-Z0-9_-]+\.[a-zA-Z0-9_-]+/g) || [];
+              for (const tok of tokens) {
+                const payload = JSON.parse(atob(tok.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')));
+                if (payload && payload.role === 'anon' && payload.ref) {
+                  supaConfig.url = `https://${payload.ref}.supabase.co`;
+                  supaConfig.key = tok;
+                  break;
+                }
+              }
+            }
+          }
+        }
+
+        if (!supaConfig.url || !supaConfig.key) {
+          statusEl.textContent = '📴 Modo Local (Offline)';
+          statusEl.classList.add('warn');
+          return;
+        }
+
+        await refreshVotesFromDB();
+        setInterval(refreshVotesFromDB, 12000);
+      } catch (_) {
+        statusEl.textContent = '📴 Modo Local';
+        statusEl.classList.add('warn');
+      }
+    }
+
+    async function refreshVotesFromDB() {
+      if (!supaConfig.url || !supaConfig.key) return;
+      const statusEl = document.getElementById('voter-status');
+      const res = await fetch(`${supaConfig.url}/rest/v1/gala_2026_votes?select=category_id,nominee_index,voter_name`, {
+        headers: {
+          apikey: supaConfig.key,
+          Authorization: `Bearer ${supaConfig.key}`,
+          Accept: 'application/json'
+        }
+      });
+
+      if (!res.ok) {
+        statusEl.textContent = '⏳ Aguardando ativar SQL da Urna no Supabase';
+        statusEl.classList.add('warn');
+        supaConfig.ready = false;
+        return;
+      }
+
+      const rows = await res.json();
+      const grouped = {};
+      rows.forEach(r => {
+        if (!grouped[r.category_id]) grouped[r.category_id] = [];
+        grouped[r.category_id].push(r);
+      });
+      liveVotesByCat = grouped;
+      supaConfig.ready = true;
+
+      const uniqueVoters = new Set(rows.map(r => r.voter_name)).size;
+      statusEl.classList.remove('warn');
+      statusEl.textContent = `🟢 Urna Aberta ao Vivo • ${rows.length} votos (${uniqueVoters}/14 moradores)`;
+      renderAwards();
+    }
+
+    async function submitVote(catId, nomineeIdx) {
+      const selectEl = document.getElementById('voter-select');
+      if (!currentVoter) {
+        selectEl.focus();
+        document.getElementById('voter-bar').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        const hint = document.getElementById('voter-hint');
+        hint.style.color = '#fb7185';
+        hint.textContent = '⚠️ Escolha primeiro seu nick na caixinha ao lado para votar!';
+        return;
+      }
+
+      if (!supaConfig.ready) {
+        alert('A tabela gala_2026_votes ainda precisa ser ativada no SQL Editor do Supabase ( leva 5 segundos!).');
+        return;
+      }
+
+      // Atualização otimista instantânea na tela
+      if (!liveVotesByCat[catId]) liveVotesByCat[catId] = [];
+      liveVotesByCat[catId] = liveVotesByCat[catId].filter(v => v.voter_name !== currentVoter);
+      liveVotesByCat[catId].push({ category_id: catId, nominee_index: nomineeIdx, voter_name: currentVoter });
+      renderAwards();
+
+      const res = await fetch(`${supaConfig.url}/rest/v1/rpc/cast_gala_2026_vote`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          apikey: supaConfig.key,
+          Authorization: `Bearer ${supaConfig.key}`
+        },
+        body: JSON.stringify({
+          p_category_id: catId,
+          p_nominee_index: nomineeIdx,
+          p_voter_name: currentVoter,
+          p_voter_token: voterToken
+        })
+      });
+
+      if (res.ok) {
+        const result = await res.json();
+        if (result && result.success === false && result.reason === 'name_taken') {
+          alert(`O morador "${currentVoter}" já registrou voto nesta categoria por outro dispositivo!`);
+        }
+      }
+      await refreshVotesFromDB();
+    }
+
+    function getLeadingNomineeIndex(cat) {
+      const catVotes = liveVotesByCat[cat.id] || [];
+      if (!catVotes.length) return cat.defaultWinnerIndex;
+      const counts = cat.nominees.map((_, idx) => catVotes.filter(v => v.nominee_index === idx).length);
+      let bestIdx = 0;
+      for (let i = 1; i < counts.length; i++) {
+        if (counts[i] > counts[bestIdx]) bestIdx = i;
+      }
+      return bestIdx;
+    }
+
+    function renderSafra2026() {
+      const grid = document.getElementById('safra-grid');
+      if (!grid) return;
+      grid.innerHTML = NEWCOMERS_2026.map(n => `
+        <div class="safra-card">
+          <span class="safra-month">🌱 ${n.date}</span>
+          <div class="safra-who">${n.name}</div>
+          <p class="safra-impact">${n.desc}</p>
+        </div>
+      `).join('');
+    }
+
+    function initVoterSelect() {
+      const sel = document.getElementById('voter-select');
+      sel.innerHTML = `<option value="">— Selecione seu nick da Aliança —</option>` +
+        MEMBERS.map(m => `<option value="${m.voterKey}" ${currentVoter === m.voterKey ? 'selected' : ''}>${m.name}</option>`).join('');
+      sel.addEventListener('change', e => {
+        currentVoter = e.target.value;
+        try { localStorage.setItem(VOTER_NAME_KEY, currentVoter); } catch (_) {}
+        const hint = document.getElementById('voter-hint');
+        hint.style.color = 'var(--text-muted)';
+        hint.textContent = currentVoter ? `Votando oficialmente como ${currentVoter}!` : '1 voto por categoria (você pode mudar seu voto!)';
+        renderAwards();
+      });
+    }
+
     function renderMembers() {
       const pillsEl = document.getElementById('roster-pills');
       const spotEl = document.getElementById('member-spotlight');
@@ -1473,9 +1859,12 @@
         pillsEl.querySelectorAll('.member-chip').forEach((el, i) => {
           el.classList.toggle('active', i === idx);
         });
+        const badgeHtml = m.is2026
+          ? `<span class="cohort-badge cohort-2026">🌱 Chegou em ${m.since}</span>`
+          : `<span class="cohort-badge cohort-2025">🛡️ Veterano (${m.since})</span>`;
         spotEl.innerHTML = `
           <div>
-            <div class="ms-name">#${idx + 1} ${m.name} <span style="font-size:0.85rem;color:var(--text-muted);font-family:'JetBrains Mono',monospace">${m.handle}</span></div>
+            <div class="ms-name">#${idx + 1} ${m.name} <span style="font-size:0.85rem;color:var(--text-muted);font-family:'JetBrains Mono',monospace">${m.handle}</span> ${badgeHtml}</div>
             <div class="ms-title">${m.title}</div>
           </div>
           <div class="ms-stats">
@@ -1489,7 +1878,7 @@
       }
 
       pillsEl.innerHTML = MEMBERS.map((m, i) =>
-        `<button type="button" class="member-chip" data-idx="${i}">${m.name} (${m.tot})</button>`
+        `<button type="button" class="member-chip" data-idx="${i}">${m.is2026 ? '🌱' : '🛡️'} ${m.name} (${m.tot})</button>`
       ).join('');
 
       pillsEl.addEventListener('click', e => {
@@ -1504,17 +1893,20 @@
       root.innerHTML = AWARDS.map(cat => {
         const winIdx = savedWinners[cat.id];
         const hasWinner = typeof winIdx === 'number';
+        const catVotes = liveVotesByCat[cat.id] || [];
+        const totalCatVotes = catVotes.length;
+
         return `
           <article class="award-stage" id="${cat.id}">
             <div class="award-top">
               <div>
-                <div class="award-num">${cat.number}</div>
+                <div class="award-num">${cat.number} • 🗳️ ${totalCatVotes} voto${totalCatVotes === 1 ? '' : 's'} registrado${totalCatVotes === 1 ? '' : 's'}</div>
                 <h3 class="award-name">${cat.title}</h3>
                 <p class="award-subtitle">${cat.subtitle}</p>
               </div>
               <div class="envelope-actions">
                 <button type="button" class="btn-gold" data-reveal="${cat.id}" ${hasWinner ? 'disabled' : ''}>
-                  ${hasWinner ? '✨ Envelope Aberto' : '🥁 Rufar Tambores & Revelar'}
+                  ${hasWinner ? '✨ Envelope Aberto' : '🥁 Rufar Tambores & Revelar Líder'}
                 </button>
                 <button type="button" class="btn-ghost" data-reset="${cat.id}" style="${hasWinner ? '' : 'display:none'}">
                   ↺ Fechar
@@ -1526,7 +1918,12 @@
               ${cat.nominees.map((nom, idx) => {
                 const isWin = hasWinner && winIdx === idx;
                 const isDim = hasWinner && winIdx !== idx;
-                const chanClass = nom.channel === 'ALIANÇA' ? 'chan-ali' : 'chan-coa';
+                const chanClass = nom.channel.includes('ALIANÇA') ? 'chan-ali' : 'chan-coa';
+                const cardVoters = catVotes.filter(v => v.nominee_index === idx).map(v => v.voter_name);
+                const vCount = cardVoters.length;
+                const pct = totalCatVotes > 0 ? Math.round((vCount / totalCatVotes) * 100) : 0;
+                const isMyVote = currentVoter && cardVoters.includes(currentVoter);
+
                 return `
                   <div class="nominee-card ${isWin ? 'is-winner' : ''} ${isDim ? 'dimmed' : ''}" data-card="${cat.id}-${idx}">
                     <div class="winner-ribbon">🏆 Vencedor Oficial 2026</div>
@@ -1545,11 +1942,30 @@
                       <div class="nominee-headline">${nom.headline}</div>
                       <blockquote class="nominee-quote">${nom.quote}</blockquote>
                     </div>
+
+                    <div class="vote-open-box">
+                      <div class="vote-stats-row">
+                        <span>🗳️ ${vCount} voto${vCount === 1 ? '' : 's'}</span>
+                        <span>${pct}%</span>
+                      </div>
+                      <div class="vote-bar-track">
+                        <div class="vote-bar-fill" style="width:${pct}%"></div>
+                      </div>
+                      <div class="voters-names">
+                        ${vCount > 0 ? `Votos: <strong>${cardVoters.join(', ')}</strong>` : '<em>Seja o primeiro a votar!</em>'}
+                      </div>
+                    </div>
+
                     <div class="nominee-footer">
                       <span class="rx-pill">${nom.reactions}</span>
-                      <button type="button" class="btn-crown-manual" data-crown-cat="${cat.id}" data-crown-idx="${idx}" title="Coroar este indicado manualmente na call">
-                        👑 Coroar na Call
-                      </button>
+                      <div style="display:flex;gap:6px;align-items:center">
+                        <button type="button" class="btn-vote-card ${isMyVote ? 'voted' : ''}" data-vote-cat="${cat.id}" data-vote-idx="${idx}">
+                          ${isMyVote ? '✓ Seu Voto' : '🗳️ Votar'}
+                        </button>
+                        <button type="button" class="btn-crown-manual" data-crown-cat="${cat.id}" data-crown-idx="${idx}" title="Coroar manualmente no palco">
+                          👑
+                        </button>
+                      </div>
                     </div>
                   </div>
                 `;
@@ -1566,12 +1982,25 @@
       const board = document.getElementById('champions-board');
       board.innerHTML = AWARDS.map(cat => {
         const winIdx = savedWinners[cat.id];
+        const catVotes = liveVotesByCat[cat.id] || [];
         if (typeof winIdx !== 'number') {
+          if (catVotes.length > 0) {
+            const leadIdx = getLeadingNomineeIndex(cat);
+            const leadNom = cat.nominees[leadIdx];
+            const leadCount = catVotes.filter(v => v.nominee_index === leadIdx).length;
+            return `
+              <div class="champ-slot">
+                <div class="champ-cat">${cat.title}</div>
+                <div class="champ-who" style="color:var(--accent-emerald)">📊 Líder: ${leadNom.player} (${leadCount}v)</div>
+                <div class="champ-what">${leadNom.headline}</div>
+              </div>
+            `;
+          }
           return `
             <div class="champ-slot" style="opacity:0.55">
               <div class="champ-cat">${cat.title}</div>
-              <div class="champ-who">🔒 Envelope Lacrado</div>
-              <div class="champ-what">Aguardando revelação no palco...</div>
+              <div class="champ-who">🗳️ Votação em Aberto</div>
+              <div class="champ-what">Aguardando votos da aliança...</div>
             </div>
           `;
         }
@@ -1616,7 +2045,7 @@
         if (step >= totalSteps) {
           clearInterval(interval);
           cards.forEach(c => c.classList.remove('drumroll-focus'));
-          crownWinner(catId, cat.defaultWinnerIndex, true);
+          crownWinner(catId, getLeadingNomineeIndex(cat), true);
         }
       }, 185);
     }
@@ -1710,6 +2139,12 @@
         return;
       }
 
+      const voteBtn = e.target.closest('[data-vote-cat]');
+      if (voteBtn) {
+        submitVote(voteBtn.dataset.voteCat, Number(voteBtn.dataset.voteIdx));
+        return;
+      }
+
       const crownBtn = e.target.closest('[data-crown-cat]');
       if (crownBtn) {
         crownWinner(crownBtn.dataset.crownCat, Number(crownBtn.dataset.crownIdx), true);
@@ -1755,8 +2190,11 @@
     window.addEventListener('resize', resizeCanvases);
     resizeCanvases();
     renderMonthsChart();
+    renderSafra2026();
+    initVoterSelect();
     renderMembers();
     renderAwards();
+    initSupabaseConnection();
     animateVisuals();
   </script>
 </body>

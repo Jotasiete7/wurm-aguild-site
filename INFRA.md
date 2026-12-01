@@ -14,5 +14,5 @@
 - **Link Direto do Painel:** https://supabase.com/dashboard/project/gzhvqprdrtudyokhgxlj
 
 ### Tabelas & RPCs Usadas por este Projeto
-- **Tabelas (`.from`):** `articles`, `badges` *(leitura widget)*, `hub_admins`, `hub_feed`, `hub_photos`, `hub_poll_options`, `hub_poll_votes`, `hub_polls`, `hub_quotes`, `hub_settings`, `hub_system_status`, `resources`, `services`
-- **RPCs (`.rpc`):** `vote_photo`, `vote_poll`
+- **Tabelas (`.from`):** `articles`, `badges` *(leitura widget)*, `gala_2026_votes`, `hub_admins`, `hub_feed`, `hub_photos`, `hub_poll_options`, `hub_poll_votes`, `hub_polls`, `hub_quotes`, `hub_settings`, `hub_system_status`, `resources`, `services`
+- **RPCs (`.rpc`):** `cast_gala_2026_vote`, `vote_photo`, `vote_poll`
