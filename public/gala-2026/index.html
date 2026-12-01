@@ -673,6 +673,7 @@
     .nominee-body {
       padding: 20px;
       flex: 1;
+      min-width: 0;
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -704,6 +705,8 @@
       font-weight: 700;
       color: #fff;
       line-height: 1.35;
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }
     .nominee-quote {
       font-size: 0.87rem;
@@ -714,6 +717,8 @@
       background: rgba(255, 255, 255, 0.04);
       border-left: 3px solid var(--gold-500);
       font-style: italic;
+      overflow-wrap: anywhere;
+      word-break: break-word;
     }
 
     .nominee-footer {
@@ -1061,11 +1066,11 @@
       { name: 'Jota7', handle: '@jotasete', tot: 1524, ali: 1125, coa: 399, imgs: 161, rx: 203, title: '🔱 Guild Master, Criador do Mapa Oficial & Vítima do Escorpião Sem Premium' },
       { name: 'Calvos (CA Enemy)', handle: '@.calvs', tot: 1268, ali: 981, coa: 287, imgs: 242, rx: 274, title: '📸 Maior Paparazzi, 99 Fine Carpentry, Anfitrião do Agrofest & Receptor das Batatas do Adama' },
       { name: 'Kaligola', handle: '@queestion', tot: 960, ali: 554, coa: 406, imgs: 88, rx: 94, title: '🏗️ Pilar Nº 1 do Coastal, Mestre 99 Leatherworking, 83+ Faith & Juiz do :guanxi_down:' },
-      { name: 'Lagartixa', handle: '@the.moonmoon', tot: 685, ali: 312, coa: 373, imgs: 23, rx: 99, title: '🦎 Senhora de Goldfish State Holdings, 100 Faith, Worgmaster & Sobrevivente de Mudança IRL' },
+      { name: 'Lagartixa', handle: '@the.moonmoon', tot: 685, ali: 312, coa: 373, imgs: 23, rx: 99, title: '🦎 Senhora de Goldfish State Holdings, 100 Faith, Worgmaster & Saga da Bárbara Idosa' },
       { name: 'Jarbas, O mão furada', handle: '@rodolfomaster', tot: 446, ali: 222, coa: 224, imgs: 16, rx: 69, title: '⚖️ Equilíbrio Perfeito (222 Aliança / 224 Coastal), Navegador Sem Bússola & Fã de Esquilos' },
       { name: 'Joaum', handle: '@jojoaoberserk', tot: 346, ali: 346, coa: 0, imgs: 166, rx: 139, title: '🐉 Abatedor de Dragão Negro, Fenômeno da Rift Cadence & Senhor dos Shards 100 QL' },
       { name: 'Marikraft (Marikai)', handle: '@.marikaiofc', tot: 305, ali: 305, coa: 0, imgs: 7, rx: 25, title: '🪢 Mestre 80 Ropemaking, Fenômeno na Rift & Dona da Cama Invadida pelo Rogerinho' },
-      { name: 'Sorium (Soso)', handle: '@greicyfer', tot: 255, ali: 255, coa: 0, imgs: 35, rx: 60, title: '🐎 Rainha da Genética (95 TP & 90 TP Hell Horse), Mãe Brava do Sryugen & Fã de Sandy & Junior' },
+      { name: 'Sorium (Soso)', handle: '@greicyfer', tot: 255, ali: 255, coa: 0, imgs: 35, rx: 60, title: '🐎 Rainha da Genética (95 TP & 90 TP Hell Horse), Saga das Calcinhas na Mudança IRL & Fã de Sandy & Junior' },
       { name: 'Adamastorum (Adama)', handle: '@alacrane', tot: 230, ali: 230, coa: 0, imgs: 28, rx: 34, title: '🥔 Grande Doador das 16k+ Batatas pro Calvos, Abençoado do Holy Crop & Mestre de Fo' },
       { name: 'Zoccal Mono Bird', handle: '@murilozoccal', tot: 212, ali: 180, coa: 32, imgs: 14, rx: 28, title: '⚒️ 50 Weapon Smithing "SOLO" em Jackal (patrocinado pelos duendes invisíveis da aliança kkkk)' },
       { name: 'Deadi', handle: '@_souldier', tot: 137, ali: 49, coa: 88, imgs: 7, rx: 9, title: '🇵🇹 Chefe do Marretaum, Criador do "Lost Time Lake" (:guanxi_down:) & "Ai piquei me!!!"' },
@@ -1109,12 +1114,12 @@
             image: null
           },
           {
-            player: 'Calvos & Sorium',
-            channel: 'COASTAL',
-            date: '29/05 & 17/08/2026',
-            reactions: 'Guanxi Extremo',
-            headline: 'O Novato do SENAI com Suprema & Os 79 Coppers de Slate',
-            quote: 'Calvos: “Acabei de socorrer um novato do Senai morrendo... o cara tinha uma Horse Shoe Suprema na bolsa Starter!” • Sorium: “Cobrei 1s de slate e ele teve a cara de pau de falar que só tinha 79c!”',
+            player: 'Sorium & Calvos',
+            channel: 'ALIANÇA / COASTAL',
+            date: '29/05, 17/08 & 07/10/2026',
+            reactions: 'Guanxi & Vida Real',
+            headline: 'As Calcinhas da Mudança IRL, O Novato do SENAI & Os 79c',
+            quote: 'Sorium comemorando na vida real após se mudar de casa: “ACHEIIIIIIII MINHAS CALCINHAS!” (Calvos: “Tava na caixa de louça da garagem?”) + “Cobrei 1s de slate e ele disse que só tinha 79c!” + o novato do Senai com Suprema na bolsa Starter!',
             image: null
           }
         ]
@@ -1156,10 +1161,10 @@
           {
             player: 'Lagartixa & Calvos',
             channel: 'ALIANÇA',
-            date: '09/10 & 09/11/2026',
+            date: '02/03, 09/10 & 09/11/2026',
             reactions: '😢 x2 + 😆 x1',
             headline: 'CSI Citrino (“Dia de Identificar Corpo”) & A Bárbara Idosa',
-            quote: '5 felinos enfileirados na perícia criminal de Citrino, somados à saga da Lagartixa morrendo 4x no Barbarian (+20 anos nas costas: “meu personagem tá ficando idoso kakakka”) e às calcinhas perdidas nas caixas da mudança IRL!',
+            quote: '5 felinos enfileirados na perícia criminal de Citrino, somados à saga da Lagartixa morrendo 4x no Barbarian (+20 anos nas costas: “meu personagem tá ficando idoso kakakka”) e quase perdendo o cavalo preso no topo da montanha!',
             image: 'assets/csi-citrino.png'
           }
         ]
