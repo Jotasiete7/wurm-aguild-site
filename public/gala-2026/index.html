@@ -1691,7 +1691,9 @@
 
     // Mapa category_id -> Array de { nominee_index, voter_name }
     let liveVotesByCat = {};
-    let supaConfig = { url: '', key: '', ready: false };
+    const DEFAULT_SUPA_URL = "https://gzhvqprdrtudyokhgxlj.supabase.co";
+    const DEFAULT_SUPA_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd6aHZxcHJkcnR1ZHlva2hneGxqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc3NTQ2MTUsImV4cCI6MjA4MzMzMDYxNX0.aSJIhfViQsb0dBjb5bOup49GCrQBt93uSkZySZAXcNo";
+    let supaConfig = { url: DEFAULT_SUPA_URL, key: DEFAULT_SUPA_KEY, ready: false };
 
     async function initSupabaseConnection() {
       const statusEl = document.getElementById('voter-status');
@@ -1699,25 +1701,6 @@
         if (window.__GALA_SUPA__ && window.__GALA_SUPA__.url && window.__GALA_SUPA__.key) {
           supaConfig.url = window.__GALA_SUPA__.url.replace(/\/$/, '');
           supaConfig.key = window.__GALA_SUPA__.key;
-        } else {
-          // Fallback automático: descobre a chave pública anon no bundle principal do mesmo domínio
-          const htmlRes = await fetch('/');
-          if (htmlRes.ok) {
-            const html = await htmlRes.text();
-            const m = html.match(/\/assets\/[^"'\s>]+\.js/);
-            if (m) {
-              const jsText = await (await fetch(m[0])).text();
-              const tokens = jsText.match(/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\.[a-zA-Z0-9_-]+\.[a-zA-Z0-9_-]+/g) || [];
-              for (const tok of tokens) {
-                const payload = JSON.parse(atob(tok.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')));
-                if (payload && payload.role === 'anon' && payload.ref) {
-                  supaConfig.url = `https://${payload.ref}.supabase.co`;
-                  supaConfig.key = tok;
-                  break;
-                }
-              }
-            }
-          }
         }
 
         if (!supaConfig.url || !supaConfig.key) {

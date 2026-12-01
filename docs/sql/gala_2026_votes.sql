@@ -55,4 +55,7 @@ BEGIN
 END;
 $$;
 
+GRANT USAGE ON SCHEMA public TO anon, authenticated;
+GRANT SELECT ON TABLE public.gala_2026_votes TO anon, authenticated;
 GRANT EXECUTE ON FUNCTION public.cast_gala_2026_vote(TEXT, SMALLINT, TEXT, TEXT) TO anon, authenticated;
+NOTIFY pgrst, 'reload schema';
