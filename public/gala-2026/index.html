@@ -1,0 +1,1758 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retrospectiva da Aliança Goldfish 2026 — Gala &amp; Awards</title>
+  <meta name="description" content="Retrospectiva interativa de 2026 da Aliança Goldfish &amp; Coastal Industries no Wurm Online: 8.564 mensagens, 989 prints, Guanxi, tragédias cômicas e 6 envelopes dourados!" />
+  <meta property="og:title" content="🐠 Retrospectiva da Aliança Goldfish 2026 — Gala &amp; Awards" />
+  <meta property="og:description" content="Conquistas absurdas, tragédias cômicas, fichas dos 14 moradores e abertura de envelopes com tambores e fanfarra!" />
+  <meta property="og:image" content="https://wurm-aguild-site.pages.dev/gala-2026/assets/hero-castle.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-void: #06070b;
+      --bg-card: rgba(16, 19, 28, 0.84);
+      --bg-card-hover: rgba(24, 28, 42, 0.94);
+      --gold-100: #fff4cc;
+      --gold-300: #f7d77e;
+      --gold-500: #d9a441;
+      --gold-700: #9b6b19;
+      --gold-glow: rgba(247, 215, 126, 0.34);
+      --border-gold: rgba(217, 164, 65, 0.28);
+      --border-bright: rgba(255, 244, 204, 0.65);
+      --text-main: #f4f5f8;
+      --text-muted: #9ca3b8;
+      --accent-alliance: #38bdf8;
+      --accent-coastal: #fb7185;
+      --accent-emerald: #34d399;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg-void);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(217, 164, 65, 0.14), transparent 52%),
+        radial-gradient(circle at 12% 40%, rgba(56, 189, 248, 0.06), transparent 40%),
+        radial-gradient(circle at 88% 75%, rgba(251, 113, 133, 0.06), transparent 40%),
+        var(--bg-void);
+    }
+
+    #particles-canvas, #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    #particles-canvas { z-index: 0; opacity: 0.75; }
+    #confetti-canvas { z-index: 90; }
+
+    /* Top Broadcast HUD */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 24px;
+      background: rgba(6, 7, 11, 0.86);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Cinzel', serif;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      font-size: 0.95rem;
+      color: var(--gold-300);
+      white-space: nowrap;
+    }
+
+    .nav-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 2px 4px;
+    }
+    .nav-pills::-webkit-scrollbar { display: none; }
+
+    .nav-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .nav-pill:hover, .nav-pill.active {
+      color: var(--gold-100);
+      border-color: var(--border-gold);
+      background: rgba(217, 164, 65, 0.14);
+    }
+
+    .hud-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn-hud {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-gold);
+      background: rgba(217, 164, 65, 0.1);
+      color: var(--gold-100);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .btn-hud:hover {
+      background: rgba(217, 164, 65, 0.24);
+      border-color: var(--gold-300);
+      transform: translateY(-1px);
+    }
+
+    /* Radio Goldfish Bar */
+    .radio-bar {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 8px 20px;
+      background: linear-gradient(90deg, rgba(155,107,25,0.22), rgba(24,28,42,0.92), rgba(155,107,25,0.22));
+      border-bottom: 1px solid var(--border-gold);
+      position: sticky;
+      top: 53px;
+      z-index: 55;
+      backdrop-filter: blur(12px);
+    }
+    .radio-bar.visible { display: flex; }
+    .radio-bar audio { height: 32px; width: min(460px, 65vw); }
+    .radio-badge {
+      font-family: 'Cinzel', serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold-300);
+      letter-spacing: 0.06em;
+    }
+
+    main {
+      position: relative;
+      z-index: 2;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 24px 96px;
+    }
+
+    /* Hero Stage */
+    .hero {
+      position: relative;
+      margin-top: 26px;
+      border-radius: 26px;
+      overflow: hidden;
+      min-height: 540px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 52px 44px;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75), inset 0 0 80px rgba(217, 164, 65, 0.12);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(180deg, rgba(6, 7, 11, 0.25) 0%, rgba(6, 7, 11, 0.72) 55%, rgba(6, 7, 11, 0.97) 100%),
+        url('assets/hero-castle.png');
+      background-size: cover;
+      background-position: center 38%;
+      transform: scale(1.03);
+      animation: slowZoom 24s ease-in-out infinite alternate;
+      z-index: 0;
+    }
+    @keyframes slowZoom {
+      from { transform: scale(1.02); }
+      to { transform: scale(1.09); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 920px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(217, 164, 65, 0.16);
+      border: 1px solid var(--border-bright);
+      color: var(--gold-100);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      margin-bottom: 16px;
+    }
+
+    h1.hero-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2.3rem, 5vw, 4.2rem);
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: 0.03em;
+      background: linear-gradient(135deg, #fff8db 0%, #f7d77e 38%, #d9a441 72%, #fff3c4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 10px 40px rgba(217, 164, 65, 0.28);
+      margin-bottom: 14px;
+    }
+
+    .hero-sub {
+      font-size: 1.08rem;
+      color: #d7dce8;
+      line-height: 1.6;
+      max-width: 740px;
+      margin-bottom: 28px;
+    }
+
+    .hero-kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .kpi-box {
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(10, 12, 19, 0.78);
+      border: 1px solid var(--border-gold);
+      backdrop-filter: blur(10px);
+    }
+    .kpi-num {
+      font-family: 'Cinzel', serif;
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--gold-300);
+    }
+    .kpi-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Section Headers */
+    .stage-section {
+      padding-top: 84px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 40px;
+    }
+    .section-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold-500);
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.75rem, 3.3vw, 2.65rem);
+      font-weight: 800;
+      color: var(--gold-100);
+      margin-bottom: 10px;
+    }
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.55;
+    }
+
+    /* Stat Trophies Grid */
+    .trophies-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .stat-trophy-card {
+      position: relative;
+      padding: 24px;
+      border-radius: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .stat-trophy-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55), 0 0 28px rgba(217, 164, 65, 0.14);
+      border-color: var(--gold-300);
+    }
+    .stat-icon {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    .stat-category {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold-300);
+      font-weight: 700;
+    }
+    .stat-champion {
+      font-family: 'Cinzel', serif;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #fff;
+      margin: 6px 0 4px;
+    }
+    .stat-metric {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.92rem;
+      color: var(--gold-300);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .stat-podium {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* Monthly Timeline Chart */
+    .chart-panel {
+      padding: 28px;
+      border-radius: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      margin-bottom: 32px;
+    }
+    .chart-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.2rem;
+      color: var(--gold-100);
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .legend {
+      display: flex;
+      gap: 16px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 5px;
+    }
+    .months-bars {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 10px;
+      align-items: end;
+      height: 190px;
+      padding-top: 20px;
+    }
+    .m-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100%;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+    .m-stack {
+      width: 100%;
+      max-width: 46px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      border-radius: 8px 8px 3px 3px;
+      overflow: hidden;
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+    .m-col:hover .m-stack { transform: scaleY(1.04); }
+    .bar-ali { background: linear-gradient(180deg, #38bdf8, #0284c7); }
+    .bar-coa { background: linear-gradient(180deg, #fb7185, #e11d48); }
+    .m-tot { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--gold-100); }
+    .m-lbl { font-size: 0.75rem; color: var(--text-muted); font-weight: 600; }
+
+    /* Member Explorer */
+    .roster-panel {
+      padding: 28px;
+      border-radius: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+    }
+    .roster-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .member-chip {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.04);
+      color: var(--text-main);
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .member-chip:hover, .member-chip.active {
+      background: linear-gradient(135deg, rgba(217,164,65,0.32), rgba(155,107,25,0.22));
+      border-color: var(--gold-300);
+      color: var(--gold-100);
+    }
+    .member-spotlight {
+      margin-top: 20px;
+      padding: 22px;
+      border-radius: 16px;
+      background: rgba(8, 10, 16, 0.78);
+      border: 1px solid var(--border-gold);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .ms-name {
+      font-family: 'Cinzel', serif;
+      font-size: 1.4rem;
+      color: var(--gold-300);
+      font-weight: 800;
+    }
+    .ms-title {
+      font-size: 0.88rem;
+      color: var(--gold-100);
+      margin-top: 3px;
+    }
+    .ms-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .ms-stat-item {
+      text-align: center;
+      min-width: 90px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.04);
+    }
+    .ms-stat-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .ms-stat-lbl {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    /* Award Ceremony Stage Cards */
+    .award-stage {
+      margin-bottom: 68px;
+      padding: 36px;
+      border-radius: 28px;
+      background: linear-gradient(180deg, rgba(18, 21, 32, 0.92), rgba(10, 12, 18, 0.96));
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+      position: relative;
+    }
+
+    .award-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(217, 164, 65, 0.2);
+    }
+
+    .award-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--gold-500);
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+    }
+    .award-name {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.45rem, 2.6vw, 2.1rem);
+      color: var(--gold-100);
+      margin-top: 4px;
+    }
+    .award-subtitle {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+
+    .envelope-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-gold {
+      padding: 12px 22px;
+      border-radius: 12px;
+      border: 1px solid var(--border-bright);
+      background: linear-gradient(135deg, #f7d77e 0%, #d9a441 55%, #b57d1e 100%);
+      color: #120e05;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      box-shadow: 0 8px 26px rgba(217, 164, 65, 0.35);
+      transition: all 0.2s ease;
+    }
+    .btn-gold:hover:not(:disabled) {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 12px 34px rgba(247, 215, 126, 0.55);
+    }
+    .btn-gold:disabled {
+      opacity: 0.6;
+      cursor: default;
+    }
+
+    .btn-ghost {
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-ghost:hover { color: #fff; border-color: rgba(255,255,255,0.38); }
+
+    .nominees-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 18px;
+    }
+
+    .nominee-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-radius: 18px;
+      background: rgba(12, 15, 24, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+      transition: all 0.28s ease;
+    }
+
+    .nominee-card.drumroll-focus {
+      border-color: #fff4cc;
+      box-shadow: 0 0 38px rgba(247, 215, 126, 0.78);
+      transform: translateY(-6px) scale(1.02);
+    }
+
+    .nominee-card.is-winner {
+      border: 2px solid var(--gold-300);
+      background: linear-gradient(180deg, rgba(52, 39, 12, 0.72), rgba(14, 16, 24, 0.96));
+      box-shadow: 0 0 50px rgba(217, 164, 65, 0.45);
+      transform: translateY(-6px);
+    }
+
+    .nominee-card.dimmed {
+      opacity: 0.48;
+      filter: grayscale(25%);
+    }
+    .nominee-card.dimmed:hover {
+      opacity: 0.88;
+      filter: none;
+    }
+
+    .winner-ribbon {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: linear-gradient(90deg, #b57d1e, #f7d77e, #b57d1e);
+      color: #140f04;
+      font-family: 'Cinzel', serif;
+      font-size: 0.78rem;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .nominee-card.is-winner .winner-ribbon { display: flex; }
+
+    .nominee-thumb-wrap {
+      position: relative;
+      height: 190px;
+      overflow: hidden;
+      cursor: zoom-in;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      background: #050608;
+    }
+    .nominee-thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .nominee-thumb-wrap:hover .nominee-thumb { transform: scale(1.06); }
+    .zoom-hint {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: rgba(0,0,0,0.72);
+      color: var(--gold-100);
+      font-size: 0.7rem;
+      font-weight: 600;
+    }
+
+    .nominee-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .nominee-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.74rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .chan-badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .chan-ali { background: rgba(56, 189, 248, 0.15); color: var(--accent-alliance); }
+    .chan-coa { background: rgba(251, 113, 133, 0.15); color: var(--accent-coastal); }
+
+    .nominee-player {
+      font-family: 'Cinzel', serif;
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: var(--gold-300);
+    }
+    .nominee-headline {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.35;
+    }
+    .nominee-quote {
+      font-size: 0.87rem;
+      color: #cbd2e1;
+      line-height: 1.55;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border-left: 3px solid var(--gold-500);
+      font-style: italic;
+    }
+
+    .nominee-footer {
+      padding: 12px 20px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .rx-pill {
+      font-size: 0.78rem;
+      color: var(--gold-100);
+      background: rgba(217, 164, 65, 0.12);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .btn-crown-manual {
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid rgba(217, 164, 65, 0.35);
+      background: rgba(217, 164, 65, 0.1);
+      color: var(--gold-300);
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .btn-crown-manual:hover {
+      background: var(--gold-300);
+      color: #111;
+    }
+
+    /* Final Hall of Champions Summary */
+    .finale-board {
+      padding: 40px;
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(247, 215, 126, 0.18), transparent 65%),
+        rgba(12, 14, 22, 0.95);
+      border: 2px solid var(--border-gold);
+      text-align: center;
+    }
+    .champions-summary-grid {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      text-align: left;
+    }
+    .champ-slot {
+      padding: 18px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border-gold);
+    }
+    .champ-cat {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold-500);
+      font-weight: 700;
+    }
+    .champ-who {
+      font-family: 'Cinzel', serif;
+      font-size: 1.2rem;
+      color: var(--gold-100);
+      font-weight: 800;
+      margin: 6px 0 3px;
+    }
+    .champ-what {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(3, 4, 7, 0.92);
+      backdrop-filter: blur(14px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: min(1180px, 92vw);
+      max-height: 74vh;
+      border-radius: 14px;
+      border: 1px solid var(--border-bright);
+      box-shadow: 0 24px 80px rgba(0,0,0,0.9);
+      object-fit: contain;
+    }
+    .lightbox-caption {
+      margin-top: 16px;
+      max-width: 820px;
+      text-align: center;
+    }
+    .lightbox-caption h4 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-300);
+      font-size: 1.2rem;
+      margin-bottom: 4px;
+    }
+    .lightbox-caption p {
+      color: #e2e8f0;
+      font-size: 0.94rem;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 26px;
+      font-size: 1.8rem;
+      background: none;
+      border: none;
+      color: var(--gold-100);
+      cursor: pointer;
+    }
+
+    @media (max-width: 820px) {
+      .hero { padding: 32px 22px; min-height: 440px; }
+      .award-stage { padding: 22px 18px; }
+      .months-bars { gap: 4px; }
+      .m-tot { font-size: 0.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="particles-canvas"></canvas>
+  <canvas id="confetti-canvas"></canvas>
+
+  <header class="topbar">
+    <div class="brand">🐠 RETROSPECTIVA ALIANÇA GOLDFISH 2026</div>
+    <nav class="nav-pills">
+      <a class="nav-pill active" href="#abertura">Abertura</a>
+      <a class="nav-pill" href="#estatisticas">Estatísticas &amp; Guanxi</a>
+      <a class="nav-pill" href="#membros">14 Moradores</a>
+      <a class="nav-pill" href="#cat-perola">1. Pérola</a>
+      <a class="nav-pill" href="#cat-tragedia">2. Tragédias</a>
+      <a class="nav-pill" href="#cat-grind">3. Grind &amp; "Solo"</a>
+      <a class="nav-pill" href="#cat-reliquia">4. Relíquia &amp; Haras</a>
+      <a class="nav-pill" href="#cat-print">5. Print Épico</a>
+      <a class="nav-pill" href="#cat-flagra">6. Flagra Meme</a>
+      <a class="nav-pill" href="#campeoes">Campeões</a>
+    </nav>
+    <div class="hud-controls">
+      <button class="btn-hud" id="btn-sound" type="button">🔊 Efeitos: ON</button>
+      <button class="btn-hud" id="btn-fullscreen" type="button">⛶ Tela Cheia</button>
+      <button class="btn-hud" id="btn-reset-all" type="button" title="Fecha todos os envelopes para ensaiar de novo">↺ Ensaio</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ATO I: ABERTURA -->
+    <section class="hero" id="abertura">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="eyebrow">✨ Especial de Fim de Ano • Nostalgia, Zoeira &amp; Guanxi</div>
+        <h1 class="hero-title">Retrospectiva da Aliança Goldfish 2026</h1>
+        <p class="hero-sub">
+          De Coastal Industries a Goldfish State Holdings e às estradas de Jackal: um ano inteiro de conquistas absurdas, tragédias cômicas, doações de batata, Guanxi duvidoso e muita amizade no Wurm Online.
+        </p>
+        <div class="hero-kpis">
+          <div class="kpi-box">
+            <div class="kpi-num">8.564</div>
+            <div class="kpi-label">Mensagens Válidas em 2026</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">989</div>
+            <div class="kpi-label">Prints &amp; Capturas Históricas</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">1.348</div>
+            <div class="kpi-label">Reações &amp; Fiscalizações de Guanxi</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">14</div>
+            <div class="kpi-label">Moradores da Família Goldfish</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATO II: TROFÉUS AUTOMÁTICOS DE ESTATÍSTICA -->
+    <section class="stage-section" id="estatisticas">
+      <div class="section-header">
+        <div class="section-tag">Ato I • Os Números Não Mentem</div>
+        <h2 class="section-title">Troféus Oficiais de Estatística</h2>
+        <p class="section-desc">Conquistas matemáticas cravadas diretamente dos 12 meses de atividade combinada entre Aliança Goldfish (6.307 msgs) e Coastal Industries (2.257 msgs).</p>
+      </div>
+
+      <div class="trophies-grid">
+        <div class="stat-trophy-card">
+          <div class="stat-icon">👑</div>
+          <div class="stat-category">Rei do Microfone (Tagarela de Ouro)</div>
+          <div class="stat-champion">Pedruo</div>
+          <div class="stat-metric">1.861 mensagens (21,7% da aliança!)</div>
+          <div class="stat-podium">
+            🥈 <strong>Jota7</strong> — 1.524 msgs (1.125 Aliança / 399 Coastal)<br/>
+            🥉 <strong>Calvos (CA Enemy)</strong> — 1.268 msgs (981 Aliança / 287 Coastal)
+          </div>
+        </div>
+
+        <div class="stat-trophy-card">
+          <div class="stat-icon">📸</div>
+          <div class="stat-category">Maior Paparazzi de Ouro</div>
+          <div class="stat-champion">Calvos (CA Enemy)</div>
+          <div class="stat-metric">242 prints enviados no ano</div>
+          <div class="stat-podium">
+            🥈 <strong>Pedruo</strong> — 184 prints<br/>
+            🥉 <strong>Joaum</strong> — 166 prints <em>(48% de tudo que ele posta é print brabo!)</em>
+          </div>
+        </div>
+
+        <div class="stat-trophy-card">
+          <div class="stat-icon">❤️</div>
+          <div class="stat-category">Ímã de Reações (Foto-Finish!)</div>
+          <div class="stat-champion">Calvos (CA Enemy)</div>
+          <div class="stat-metric">274 reações recebidas (+2 de vantagem!)</div>
+          <div class="stat-podium">
+            🥈 <strong>Pedruo</strong> — 272 reações <em>(decidido nos acréscimos!)</em><br/>
+            🥉 <strong>Jota7</strong> — 203 reações • 4º <strong>Joaum</strong> — 139 reações
+          </div>
+        </div>
+
+        <div class="stat-trophy-card">
+          <div class="stat-icon">🏗️</div>
+          <div class="stat-category">Guardião de Coastal Industries</div>
+          <div class="stat-champion">Kaligola - Pagador de 10%</div>
+          <div class="stat-metric">406 mensagens no chat Coastal</div>
+          <div class="stat-podium">
+            🥈 <strong>Jota7</strong> — 399 msgs no Coastal<br/>
+            🥉 <strong>Lagartixa</strong> — 373 msgs no Coastal
+          </div>
+        </div>
+
+        <div class="stat-trophy-card">
+          <div class="stat-icon">🧧</div>
+          <div class="stat-category">Tribunal do Guanxi (Crédito Social)</div>
+          <div class="stat-champion">Kaligola &amp; Pedruo</div>
+          <div class="stat-metric">Maiores fiscais de :guanxi_down:</div>
+          <div class="stat-podium">
+            <em>"Você é a média do Guanxi das 2 pessoas com quem anda"</em> — Calvos<br/>
+            <em>"Como alguém com crédito negativado ainda tenta entender?"</em> — Pedruo
+          </div>
+        </div>
+
+        <div class="stat-trophy-card">
+          <div class="stat-icon">🦉</div>
+          <div class="stat-category">Corujão da Madrugada (00h–06h)</div>
+          <div class="stat-champion">Pedruo</div>
+          <div class="stat-metric">43 mensagens na calada da noite</div>
+          <div class="stat-podium">
+            🥈 <strong>Kaligola</strong> — 39 msgs • 🥉 <strong>Jota7</strong> — 38 msgs<br/>
+            <em>"Esse negócio de dormir é overrated, bora grindar"</em>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gráfico Mensal -->
+      <div class="chart-panel">
+        <div class="chart-title">
+          <span>📈 Termômetro Mês a Mês de 2026 (Pico: Agosto com 1.126 msgs &amp; Setembro com 197 prints)</span>
+          <div class="legend">
+            <span><i class="dot" style="background:#38bdf8"></i>[ALIANÇA]</span>
+            <span><i class="dot" style="background:#fb7185"></i>[COASTAL]</span>
+          </div>
+        </div>
+        <div class="months-bars" id="months-chart"></div>
+      </div>
+
+      <!-- Cartão dos 14 Moradores -->
+      <div class="roster-panel" id="membros">
+        <div class="chart-title" style="margin-bottom:6px">
+          <span>🛡️ Família Goldfish 2026 — Os 14 Moradores Oficiais (Clique para abrir a ficha!)</span>
+        </div>
+        <p style="font-size:0.86rem;color:var(--text-muted)">
+          Todos os moradores ativos da nossa retrospectiva, sem deixar ninguém de fora
+          <span style="opacity:0.8">(+ um salve nostálgico ao ex-morador <strong>Kohat</strong>, que também fez parte da aliança durante 2026)</span>:
+        </p>
+        <div class="roster-pills" id="roster-pills"></div>
+        <div class="member-spotlight" id="member-spotlight"></div>
+      </div>
+    </section>
+
+    <!-- ATO III: ENVELOPES DOURADOS -->
+    <section class="stage-section">
+      <div class="section-header">
+        <div class="section-tag">Ato II • A Hora do Envelope Dourado</div>
+        <h2 class="section-title">Categorias Principais — Gala 2026</h2>
+        <p class="section-desc">
+          Clique nas imagens para ampliar em tela cheia na transmissão. Use <strong>"🥁 Rufar Tambores &amp; Revelar"</strong> para abrir o envelope eleito pelos dados, ou clique em <strong>"👑 Coroar na Call"</strong> em qualquer card se a galera decidir no voto ao vivo!
+        </p>
+      </div>
+
+      <div id="awards-container"></div>
+    </section>
+
+    <!-- ATO IV: QUADRO FINAL DOS CAMPEÕES -->
+    <section class="stage-section" id="campeoes">
+      <div class="finale-board">
+        <div class="eyebrow">🏛️ Panteão Goldfish &amp; Coastal 2026</div>
+        <h2 class="section-title" style="margin-bottom:8px">Galeria Oficial de Campeões</h2>
+        <p class="section-desc" style="margin:0 auto">À medida que você abre os envelopes acima, os vencedores ficam gravados abaixo — perfeito para tirar o print final da Gala e postar no <code>#anúncios</code>!</p>
+        <div class="champions-summary-grid" id="champions-board"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fechar">&times;</button>
+    <img id="lightbox-img" src="" alt="Print ampliado" />
+    <div class="lightbox-caption">
+      <h4 id="lightbox-title"></h4>
+      <p id="lightbox-desc"></p>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DADOS REAIS DE 2026 EXTRAÍDOS DOS LOGS
+    // =========================================================================
+    const MONTHLY_DATA = [
+      { m: 'Jan', ali: 153, coa: 528, imgs: 56 },
+      { m: 'Fev', ali: 241, coa: 143, imgs: 38 },
+      { m: 'Mar', ali: 102, coa: 253, imgs: 36 },
+      { m: 'Abr', ali: 297, coa: 284, imgs: 38 },
+      { m: 'Mai', ali: 402, coa: 335, imgs: 73 },
+      { m: 'Jun', ali: 921, coa: 191, imgs: 120 },
+      { m: 'Jul', ali: 747, coa: 175, imgs: 69 },
+      { m: 'Ago', ali: 1050, coa: 76, imgs: 127 },
+      { m: 'Set', ali: 1000, coa: 58, imgs: 197 },
+      { m: 'Out', ali: 921, coa: 126, imgs: 136 },
+      { m: 'Nov', ali: 465, coa: 88, imgs: 98 },
+      { m: 'Dez*', ali: 8, coa: 0, imgs: 1 }
+    ];
+
+    const MEMBERS = [
+      { name: 'Pedruo', handle: '@pedrohdias.', tot: 1861, ali: 1580, coa: 281, imgs: 184, rx: 272, title: '👑 Rei do Microfone, Fiscal de Guanxi, Corujão & Artesão da Supreme Saddle' },
+      { name: 'Jota7', handle: '@jotasete', tot: 1524, ali: 1125, coa: 399, imgs: 161, rx: 203, title: '🔱 Guild Master, Criador do Mapa Oficial & Vítima do Escorpião Sem Premium' },
+      { name: 'Calvos (CA Enemy)', handle: '@.calvs', tot: 1268, ali: 981, coa: 287, imgs: 242, rx: 274, title: '📸 Maior Paparazzi, 99 Fine Carpentry, Anfitrião do Agrofest & Receptor das Batatas do Adama' },
+      { name: 'Kaligola', handle: '@queestion', tot: 960, ali: 554, coa: 406, imgs: 88, rx: 94, title: '🏗️ Pilar Nº 1 do Coastal, Mestre 99 Leatherworking, 83+ Faith & Juiz do :guanxi_down:' },
+      { name: 'Lagartixa', handle: '@the.moonmoon', tot: 685, ali: 312, coa: 373, imgs: 23, rx: 99, title: '🦎 Senhora de Goldfish State Holdings, 100 Faith, Worgmaster & Sobrevivente de Mudança IRL' },
+      { name: 'Jarbas, O mão furada', handle: '@rodolfomaster', tot: 446, ali: 222, coa: 224, imgs: 16, rx: 69, title: '⚖️ Equilíbrio Perfeito (222 Aliança / 224 Coastal), Navegador Sem Bússola & Fã de Esquilos' },
+      { name: 'Joaum', handle: '@jojoaoberserk', tot: 346, ali: 346, coa: 0, imgs: 166, rx: 139, title: '🐉 Abatedor de Dragão Negro, Fenômeno da Rift Cadence & Senhor dos Shards 100 QL' },
+      { name: 'Marikraft (Marikai)', handle: '@.marikaiofc', tot: 305, ali: 305, coa: 0, imgs: 7, rx: 25, title: '🪢 Mestre 80 Ropemaking, Fenômeno na Rift & Dona da Cama Invadida pelo Rogerinho' },
+      { name: 'Sorium (Soso)', handle: '@greicyfer', tot: 255, ali: 255, coa: 0, imgs: 35, rx: 60, title: '🐎 Rainha da Genética (95 TP & 90 TP Hell Horse), Mãe Brava do Sryugen & Fã de Sandy & Junior' },
+      { name: 'Adamastorum (Adama)', handle: '@alacrane', tot: 230, ali: 230, coa: 0, imgs: 28, rx: 34, title: '🥔 Grande Doador das 16k+ Batatas pro Calvos, Abençoado do Holy Crop & Mestre de Fo' },
+      { name: 'Zoccal Mono Bird', handle: '@murilozoccal', tot: 212, ali: 180, coa: 32, imgs: 14, rx: 28, title: '⚒️ 50 Weapon Smithing "SOLO" em Jackal (patrocinado pelos duendes invisíveis da aliança kkkk)' },
+      { name: 'Deadi', handle: '@_souldier', tot: 137, ali: 49, coa: 88, imgs: 7, rx: 9, title: '🇵🇹 Chefe do Marretaum, Criador do "Lost Time Lake" (:guanxi_down:) & "Ai piquei me!!!"' },
+      { name: 'Sryugen (Yugen Onegai)', handle: '@sr.ygn', tot: 70, ali: 70, coa: 0, imgs: 5, rx: 11, title: '🌅 Cortador Oficial de 2 Walnuts, "Mim dê mamãe Sorium" & Feliz no Pouco (30 Body Strength)' },
+      { name: 'Tavivo', handle: '@tavivo', tot: 31, ali: 31, coa: 0, imgs: 4, rx: 4, title: '🐕 Domador do Rogerinho Fantasma, Dorminhoco a 3 FPS & Dependente Oficial do Mapa Yaga' }
+    ];
+
+    const AWARDS = [
+      {
+        id: 'cat-perola',
+        number: 'Categoria 01 • Humor, Guanxi & Zoeira',
+        title: '💬 Pérola / Frase Inesquecível do Ano',
+        subtitle: 'Aquelas falas que definiram o espírito caótico da Aliança Goldfish em 2026.',
+        defaultWinnerIndex: 1,
+        nominees: [
+          {
+            player: 'Pedruo',
+            channel: 'ALIANÇA',
+            date: '13/06 & 08/10/2026',
+            reactions: '🏳️‍🌈 x4, 👍 x1',
+            headline: 'Filosofia da Madrugada & O Álibi do Hell Horse',
+            quote: '“Eu n posso sair da deed pq to incubando meu HH” — somado ao lema da meia-noite: “[00:42] Pedruo has reached 80 Hatchet! esse negocio de fazer amor é overrated, bora grindar.”',
+            image: null
+          },
+          {
+            player: 'Sryugen & Sorium',
+            channel: 'ALIANÇA',
+            date: '21/06 & 26/08/2026',
+            reactions: '😆 Clássico de Família',
+            headline: '“EU CORTEI DUAS!” & O Caso Conselho Tutelar',
+            quote: 'Depois de cortar só 2 nogueiras pro Calvos (“parei pra ajudar minha mãe”), Yugen pediu fragmento no chat sem ver que a Sorium tinha 90 na própria deed: “😮 mim dê mamãe” — Sorium: “Depois eu dou uns tapas e vão chamar o conselho tutelar!”',
+            image: null
+          },
+          {
+            player: 'Deadi',
+            channel: 'COASTAL',
+            date: '15/01 & 16/01/2026',
+            reactions: ':guanxi_down: x2',
+            headline: 'Filosofia Lusitana de Trabalho & O Lago Perdido',
+            quote: '“O meu problema não é não querer trabalhar, mas sim aparecer trabalho quando tou a trabalhar noutra coisa xD” — e a farpa: “eu tava interessado nos shafts da deed até aparecer o Zoccal, a partir daí a qualidade dropou xD”.',
+            image: null
+          },
+          {
+            player: 'Calvos & Sorium',
+            channel: 'COASTAL',
+            date: '29/05 & 17/08/2026',
+            reactions: 'Guanxi Extremo',
+            headline: 'O Novato do SENAI com Suprema & Os 79 Coppers de Slate',
+            quote: 'Calvos: “Acabei de socorrer um novato do Senai morrendo... o cara tinha uma Horse Shoe Suprema na bolsa Starter!” • Sorium: “Cobrei 1s de slate e ele teve a cara de pau de falar que só tinha 79c!”',
+            image: null
+          }
+        ]
+      },
+      {
+        id: 'cat-tragedia',
+        number: 'Categoria 02 • Lágrimas, Risadas & Respawn',
+        title: '💀 Tragédia Cômica & Desastre do Ano',
+        subtitle: 'Porque nenhuma retrospectiva do Wurm está completa sem mortes ridículas e caos.',
+        defaultWinnerIndex: 0,
+        nominees: [
+          {
+            player: 'Jota7',
+            channel: 'ALIANÇA',
+            date: '15/09/2026 12:55',
+            reactions: '😆 x4, 👀 x1 (5 reações)',
+            headline: 'O Escorpião Campeão & O Premium Vencido de Madrugada',
+            quote: '“Achei esquisito pq o unicórnio parecia mais forte q o normal... encontrei um escorpião campeão OBAAA tomei 3 hits e morri (sorte q não saiu no DEATH do sul)... Fui olhar no K: tinha acabado meu premium de madrugada.”',
+            image: null
+          },
+          {
+            player: 'Deadi',
+            channel: 'ALIANÇA',
+            date: '08/09/2026 20:48',
+            reactions: 'Plantão de Luto',
+            headline: 'Emboscado pelo Asilo dos Trolls',
+            quote: '[20:47:23] Deadi slain by Defeated Foe #1, old Troll, aged Troll — quando a gangue da terceira idade de Trolls não perdoou nosso tuga!',
+            image: null
+          },
+          {
+            player: 'Tavivo & Marikraft',
+            channel: 'ALIANÇA',
+            date: '27/01 & 18/06/2026',
+            reactions: 'Puro Caos Fraternal',
+            headline: 'Fratricídio às 4h da Manhã & Morte ao Som de Paredão',
+            quote: '[04:09:16] Marikai slain by Tavivo — “OIA O TAVIVO SENDO ÚTIL NO PVP!” Seguido do imortal áudio: Tavivo_morrendo_ao_som_de_eu_vou_tocar_meu_paredão_tu_tu.mp3.',
+            image: null
+          },
+          {
+            player: 'Lagartixa & Calvos',
+            channel: 'ALIANÇA',
+            date: '09/10 & 09/11/2026',
+            reactions: '😢 x2 + 😆 x1',
+            headline: 'CSI Citrino (“Dia de Identificar Corpo”) & A Bárbara Idosa',
+            quote: '5 felinos enfileirados na perícia criminal de Citrino, somados à saga da Lagartixa morrendo 4x no Barbarian (+20 anos nas costas: “meu personagem tá ficando idoso kakakka”) e às calcinhas perdidas nas caixas da mudança IRL!',
+            image: 'assets/csi-citrino.png'
+          }
+        ]
+      },
+      {
+        id: 'cat-grind',
+        number: 'Categoria 03 • Suor, Calos & "Ajuda Invisível"',
+        title: '⚔️ Conquista, Grind & O "Solo" do Ano',
+        subtitle: 'Níveis 99, Fé 100 e o "lobo solitário" mais bem patrocinado de Jackal.',
+        defaultWinnerIndex: 0,
+        nominees: [
+          {
+            player: 'Lagartixa',
+            channel: 'ALIANÇA',
+            date: '08/10/2026 08:00',
+            reactions: '🔥 x3 (+ 5 reações nos 60 Faith)',
+            headline: 'Ascensão Divina: 100 de Fé + Senhora da Deed + Worgmaster!',
+            quote: '[07:57:44] You have reached 100 Faith! — coroando o ano em que assumiu a deed Goldfish State Holdings, pegou 50 Channeling e virou Worgmaster Lagartixa.',
+            image: null
+          },
+          {
+            player: 'Kaligola',
+            channel: 'COASTAL',
+            date: '2026',
+            reactions: 'Lenda do Couro',
+            headline: 'Mestre Absoluto: 99 de Leatherworking & 83,3+ Faith!',
+            quote: 'Alcançou o cobiçado nível 99 de Leatherworking vestindo a aliança inteira, além de manter mais de 83,3 de Faith nas madrugadas do Coastal!',
+            image: null
+          },
+          {
+            player: 'Calvos & Adamastorum',
+            channel: 'COASTAL / ALIANÇA',
+            date: '08/05 & 22/10/2026',
+            reactions: '🇧🇷 x2, 🙌 x2',
+            headline: '99 Fine Carpentry, Holy Crop & As 16k+ Batatas Doadas!',
+            quote: 'Calvos cravando 99 Fine Carpentry + 95 Mining e liderando o Agrofest — abastecido pelas lendárias remessas de milhares de batatas cultivadas e doadas pelo Adamastorum!',
+            image: null
+          },
+          {
+            player: 'Zoccal Mono Bird',
+            channel: 'ALIANÇA',
+            date: '18/11/2026 08:51',
+            reactions: '🙏 x3, 💅 x1, ♥️ x1 (6 reações)',
+            headline: '50 Weapon Smithing “JACKAL ALONE” (*Contém Duendes Invisíveis*)',
+            quote: 'Mandaram o Zoccal aprender a se virar sozinho e ele gritou orgulhoso “Jackal alone!” — esquecendo só o detalhe da galera trabalhando escondida suprindo todo o metal e itens que brotavam magicamente no baú dele kkkkk!',
+            image: null
+          }
+        ]
+      },
+      {
+        id: 'cat-reliquia',
+        number: 'Categoria 04 • Drops, Crafts Supremos & Genética',
+        title: '🐉 Relíquia, Criatura & Caçada do Ano',
+        subtitle: 'Quando o RNG ajoelha perante a competência da Aliança Goldfish.',
+        defaultWinnerIndex: 1,
+        nominees: [
+          {
+            player: 'Joaum',
+            channel: 'ALIANÇA',
+            date: '16/07 & 24/08/2026',
+            reactions: '🔥 x3, ❤️ x4 (9 reações combinadas)',
+            headline: 'Top 5 Phenomenal na Rift Cadence + Shards 100,00 QL!',
+            quote: '380 pontos (phenomenal!) liderando o esquadrão ao lado de Lagartixa e Marikai na Rift, além de exibir um lote inteiro de Stone Shards 100.00 QL cravados.',
+            image: 'assets/rift-cadence.png'
+          },
+          {
+            player: 'Sorium (Soso)',
+            channel: 'ALIANÇA',
+            date: '17/09 & 27/09/2026',
+            reactions: '🔥 x3, 🇧🇷 x3, 🤣 x1 (9 reações)',
+            headline: 'Haras Olímpico: Black Silver 95 TP + Hell Horse Molten 90 TP!',
+            quote: 'Young Eckerbaron (95 Trait Points + Rare Unbelievably Fast) e Young Chasercookie (Molten Hell Horse de 90 TP + Rare Extremely Tame). Quebrou a genética do servidor!',
+            image: 'assets/horse-95tp.png'
+          },
+          {
+            player: 'Pedruo',
+            channel: 'ALIANÇA',
+            date: '05/11/2026 21:05',
+            reactions: '😮 x2, 🔥 x2, ❤️ x1 (5 reações)',
+            headline: 'Supreme Leather Saddle (QL 77,13) — “AEEEE POHA!”',
+            quote: 'Depois do pedido histórico por selas supremas no mercado, Pedruo puxou sua Rare Iron Needle e entregou a Supreme Saddle na bancada!',
+            image: 'assets/supreme-saddle.png'
+          },
+          {
+            player: 'Lagartixa',
+            channel: 'COASTAL',
+            date: '17/03/2026 12:08',
+            reactions: '🙏 x3, ❤️ x3 (6 reações)',
+            headline: 'O Precursor Raro do Coastal (60 TP Unbelievably Fast)',
+            quote: 'O nascimento que abriu a temporada de super-cavalos em março no Coastal Industries com o cobiçado trait azul de velocidade rara.',
+            image: 'assets/foal-60tp.png'
+          }
+        ]
+      },
+      {
+        id: 'cat-print',
+        number: 'Categoria 05 • Direção de Arte & Nostalgia',
+        title: '🖼️ Print Cinematográfico de Ouro',
+        subtitle: 'Capturas dignas de tela de carregamento oficial do Wurm Online.',
+        defaultWinnerIndex: 0,
+        nominees: [
+          {
+            player: 'Joaum',
+            channel: 'ALIANÇA',
+            date: '31/07/2026 21:01',
+            reactions: '❤️ x4, 🏳️‍🌈 x1 (5 reações)',
+            headline: '“All Black” — O Dragão Negro Abatido no Salão dos Cofres',
+            quote: 'Armadura negra, cavalo negro e um colossal Black Dragon tombado diante da lareira acesa e dos cofres runados dourados.',
+            image: 'assets/black-dragon.png'
+          },
+          {
+            player: 'Jota7',
+            channel: 'ALIANÇA',
+            date: '28/09/2026 23:04',
+            reactions: '👏 x3, 🍷 x1, 🫡 x1 (5 reações)',
+            headline: '“5 Horas Depois” — A Grande Forja Subterrânea',
+            quote: 'Tapete verde-amarelo no chão de pedra, fornalhas triplas, baús dourados, estátuas prateadas no mezanino e a call acesa com Deadi, Joaum e Jota7.',
+            image: 'assets/great-forge.png'
+          },
+          {
+            player: 'Calvos (CA Enemy)',
+            channel: 'COASTAL',
+            date: '01/01/2026 20:27',
+            reactions: '😱 x2 (1º print do ano!)',
+            headline: '“Carai... é mais lindo ao vivo” — O Castelo-Ilha Duplo',
+            quote: 'O primeiro print de 2026: duas pontes monumentais levando à fortaleza insular emoldurada pelas montanhas nevadas.',
+            image: 'assets/hero-castle.png'
+          },
+          {
+            player: 'Sryugen (Yugen Onegai)',
+            channel: 'ALIANÇA',
+            date: '05/08/2026 22:11',
+            reactions: '🙏 x3, 🔥 x1 (4 reações)',
+            headline: 'Crepúsculo Dourado na Carroça rumo à Fortaleza',
+            quote: 'A saudade que fez até voltar de viagem mais cedo: admirando o pôr do sol dourado sobre os muros iluminados em verde-esmeralda.',
+            image: 'assets/sunset-wagon.jpg'
+          }
+        ]
+      },
+      {
+        id: 'cat-flagra',
+        number: 'Categoria 06 • Memes, Recibos & Bastidores',
+        title: '🤣 Flagra / Print Meme de Ouro',
+        subtitle: 'Provas fotográficas irrefutáveis que jamais serão apagadas da história da aliança.',
+        defaultWinnerIndex: 0,
+        nominees: [
+          {
+            player: 'Calvos (CA Enemy)',
+            channel: 'ALIANÇA',
+            date: '15/09/2026 19:42',
+            reactions: '🇧🇷 x6, 🏳️‍🌈 x1 (7 reações — Top #1 Print do Ano!)',
+            headline: 'Alta Gastronomia: “Joaum’s Golden Curry”',
+            quote: 'O print mais reagido de 2026 inteiro eternizando a lendária receita dourada batizada em homenagem ao Joaum.',
+            image: 'assets/golden-curry.png'
+          },
+          {
+            player: 'Tavivo',
+            channel: 'ALIANÇA',
+            date: '06/06/2026 23:29',
+            reactions: '😆 x4 (4 reações)',
+            headline: '“Mora num palácio e dorme com os bixos” — Rogerinho Fantasma',
+            quote: 'Amarrando o venerável cachorro gordo "Rogerinho fantasma" direto no pé da cama de dossel real que já estava ocupada pela irmã Marikai!',
+            image: 'assets/rogerinho-bed.png'
+          },
+          {
+            player: 'Jota7',
+            channel: 'ALIANÇA',
+            date: '01/07/2026 21:41',
+            reactions: '😆 x4, 👀 x1 (5 reações)',
+            headline: 'O Segredo Musical de “Sorium, A Ditadora”',
+            quote: 'O flagra implacável do status do Discord entregando a Sorium: Sandy e Junior — 🏆 6 faixas esta semana!',
+            image: 'assets/sandy-junior.png'
+          },
+          {
+            player: 'Calvos (CA Enemy)',
+            channel: 'ALIANÇA',
+            date: '15/07/2026 15:32',
+            reactions: '🔥 x4 (4 reações)',
+            headline: '“QUEM TEM DINHEIRO TEM HEM” — Buyout o/ cod Jotasiete',
+            quote: 'Quatro minutos após o leilão abrir no fórum oficial do Wurm, lá estava o avatar renascentista do chefe encerrando a conversa no buyout.',
+            image: 'assets/buyout-jota.png'
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. SINTETIZADOR DE ÁUDIO NATIVO (RUFAR DE TAMBORES + FANFARRA DE VITÓRIA)
+    // =========================================================================
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function ensureAudio() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+    }
+
+    function playDrumHit(time, intensity) {
+      if (!soundEnabled || !audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(125 + intensity * 35, time);
+      osc.frequency.exponentialRampToValueAtTime(48, time + 0.09);
+      gain.gain.setValueAtTime(0.001, time);
+      gain.gain.linearRampToValueAtTime(0.18 * intensity, time + 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.001, time + 0.095);
+      osc.connect(gain).connect(audioCtx.destination);
+      osc.start(time);
+      osc.stop(time + 0.1);
+    }
+
+    function playDrumroll(durationSec = 2.6) {
+      ensureAudio();
+      if (!soundEnabled || !audioCtx) return;
+      const now = audioCtx.currentTime;
+      let t = 0;
+      let step = 0.11;
+      while (t < durationSec) {
+        const progress = t / durationSec;
+        playDrumHit(now + t, 0.45 + progress * 0.75);
+        step = Math.max(0.042, 0.11 - progress * 0.068);
+        t += step;
+      }
+    }
+
+    function playFanfare() {
+      ensureAudio();
+      if (!soundEnabled || !audioCtx) return;
+      const now = audioCtx.currentTime;
+      const notes = [
+        { f: 523.25, t: 0.00, d: 0.16 }, // C5
+        { f: 659.25, t: 0.15, d: 0.16 }, // E5
+        { f: 783.99, t: 0.30, d: 0.18 }, // G5
+        { f: 1046.50, t: 0.48, d: 0.68 } // C6
+      ];
+      notes.forEach(n => {
+        const osc = audioCtx.createOscillator();
+        const osc2 = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sawtooth';
+        osc2.type = 'triangle';
+        osc.frequency.setValueAtTime(n.f, now + n.t);
+        osc2.frequency.setValueAtTime(n.f * 0.5, now + n.t);
+
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(2200, now + n.t);
+
+        gain.gain.setValueAtTime(0.001, now + n.t);
+        gain.gain.linearRampToValueAtTime(0.16, now + n.t + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + n.t + n.d);
+
+        osc.connect(filter);
+        osc2.connect(filter);
+        filter.connect(gain).connect(audioCtx.destination);
+        osc.start(now + n.t);
+        osc2.start(now + n.t);
+        osc.stop(now + n.t + n.d + 0.02);
+        osc2.stop(now + n.t + n.d + 0.02);
+      });
+    }
+
+    // =========================================================================
+    // 3. RENDERIZAÇÃO DE GRÁFICOS, MEMBROS E CATEGORIAS
+    // =========================================================================
+    const STORAGE_KEY = 'goldfish_awards_2026_winners_v1';
+    let savedWinners = {};
+    try {
+      savedWinners = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch (_) { savedWinners = {}; }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(savedWinners)); } catch (_) {}
+    }
+
+    function renderMonthsChart() {
+      const container = document.getElementById('months-chart');
+      const maxTot = Math.max(...MONTHLY_DATA.map(d => d.ali + d.coa));
+      container.innerHTML = MONTHLY_DATA.map(d => {
+        const tot = d.ali + d.coa;
+        const hAli = Math.round((d.ali / maxTot) * 145);
+        const hCoa = Math.round((d.coa / maxTot) * 145);
+        return `
+          <div class="m-col" title="${d.m}/2026: ${tot} msgs (${d.ali} Aliança + ${d.coa} Coastal) • ${d.imgs} prints">
+            <span class="m-tot">${tot}</span>
+            <div class="m-stack">
+              <div class="bar-ali" style="height:${Math.max(d.ali ? 3 : 0, hAli)}px"></div>
+              <div class="bar-coa" style="height:${Math.max(d.coa ? 3 : 0, hCoa)}px"></div>
+            </div>
+            <span class="m-lbl">${d.m}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderMembers() {
+      const pillsEl = document.getElementById('roster-pills');
+      const spotEl = document.getElementById('member-spotlight');
+
+      function selectMember(idx) {
+        const m = MEMBERS[idx];
+        pillsEl.querySelectorAll('.member-chip').forEach((el, i) => {
+          el.classList.toggle('active', i === idx);
+        });
+        spotEl.innerHTML = `
+          <div>
+            <div class="ms-name">#${idx + 1} ${m.name} <span style="font-size:0.85rem;color:var(--text-muted);font-family:'JetBrains Mono',monospace">${m.handle}</span></div>
+            <div class="ms-title">${m.title}</div>
+          </div>
+          <div class="ms-stats">
+            <div class="ms-stat-item"><div class="ms-stat-val">${m.tot}</div><div class="ms-stat-lbl">Msgs 2026</div></div>
+            <div class="ms-stat-item"><div class="ms-stat-val" style="color:#38bdf8">${m.ali}</div><div class="ms-stat-lbl">Aliança</div></div>
+            <div class="ms-stat-item"><div class="ms-stat-val" style="color:#fb7185">${m.coa}</div><div class="ms-stat-lbl">Coastal</div></div>
+            <div class="ms-stat-item"><div class="ms-stat-val" style="color:var(--gold-300)">${m.imgs}</div><div class="ms-stat-lbl">Prints</div></div>
+            <div class="ms-stat-item"><div class="ms-stat-val" style="color:#34d399">${m.rx}</div><div class="ms-stat-lbl">Reações</div></div>
+          </div>
+        `;
+      }
+
+      pillsEl.innerHTML = MEMBERS.map((m, i) =>
+        `<button type="button" class="member-chip" data-idx="${i}">${m.name} (${m.tot})</button>`
+      ).join('');
+
+      pillsEl.addEventListener('click', e => {
+        const btn = e.target.closest('.member-chip');
+        if (btn) selectMember(Number(btn.dataset.idx));
+      });
+      selectMember(0);
+    }
+
+    function renderAwards() {
+      const root = document.getElementById('awards-container');
+      root.innerHTML = AWARDS.map(cat => {
+        const winIdx = savedWinners[cat.id];
+        const hasWinner = typeof winIdx === 'number';
+        return `
+          <article class="award-stage" id="${cat.id}">
+            <div class="award-top">
+              <div>
+                <div class="award-num">${cat.number}</div>
+                <h3 class="award-name">${cat.title}</h3>
+                <p class="award-subtitle">${cat.subtitle}</p>
+              </div>
+              <div class="envelope-actions">
+                <button type="button" class="btn-gold" data-reveal="${cat.id}" ${hasWinner ? 'disabled' : ''}>
+                  ${hasWinner ? '✨ Envelope Aberto' : '🥁 Rufar Tambores & Revelar'}
+                </button>
+                <button type="button" class="btn-ghost" data-reset="${cat.id}" style="${hasWinner ? '' : 'display:none'}">
+                  ↺ Fechar
+                </button>
+              </div>
+            </div>
+
+            <div class="nominees-grid" id="grid-${cat.id}">
+              ${cat.nominees.map((nom, idx) => {
+                const isWin = hasWinner && winIdx === idx;
+                const isDim = hasWinner && winIdx !== idx;
+                const chanClass = nom.channel === 'ALIANÇA' ? 'chan-ali' : 'chan-coa';
+                return `
+                  <div class="nominee-card ${isWin ? 'is-winner' : ''} ${isDim ? 'dimmed' : ''}" data-card="${cat.id}-${idx}">
+                    <div class="winner-ribbon">🏆 Vencedor Oficial 2026</div>
+                    ${nom.image ? `
+                      <div class="nominee-thumb-wrap" data-lightbox="${nom.image}" data-lb-title="${nom.player} — ${nom.headline}" data-lb-desc="${nom.date} • [${nom.channel}] • ${nom.reactions}">
+                        <img class="nominee-thumb" src="${nom.image}" alt="${nom.headline}" loading="lazy" />
+                        <span class="zoom-hint">🔍 Ampliar Print</span>
+                      </div>
+                    ` : ''}
+                    <div class="nominee-body">
+                      <div class="nominee-meta">
+                        <span class="chan-badge ${chanClass}">[${nom.channel}]</span>
+                        <span style="color:var(--text-muted)">${nom.date}</span>
+                      </div>
+                      <div class="nominee-player">${nom.player}</div>
+                      <div class="nominee-headline">${nom.headline}</div>
+                      <blockquote class="nominee-quote">${nom.quote}</blockquote>
+                    </div>
+                    <div class="nominee-footer">
+                      <span class="rx-pill">${nom.reactions}</span>
+                      <button type="button" class="btn-crown-manual" data-crown-cat="${cat.id}" data-crown-idx="${idx}" title="Coroar este indicado manualmente na call">
+                        👑 Coroar na Call
+                      </button>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      renderChampionsBoard();
+    }
+
+    function renderChampionsBoard() {
+      const board = document.getElementById('champions-board');
+      board.innerHTML = AWARDS.map(cat => {
+        const winIdx = savedWinners[cat.id];
+        if (typeof winIdx !== 'number') {
+          return `
+            <div class="champ-slot" style="opacity:0.55">
+              <div class="champ-cat">${cat.title}</div>
+              <div class="champ-who">🔒 Envelope Lacrado</div>
+              <div class="champ-what">Aguardando revelação no palco...</div>
+            </div>
+          `;
+        }
+        const nom = cat.nominees[winIdx];
+        return `
+          <div class="champ-slot">
+            <div class="champ-cat">${cat.title}</div>
+            <div class="champ-who">🏆 ${nom.player}</div>
+            <div class="champ-what">${nom.headline}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function crownWinner(catId, winnerIdx, withFanfare = true) {
+      savedWinners[catId] = winnerIdx;
+      saveState();
+      renderAwards();
+      if (withFanfare) {
+        playFanfare();
+        burstConfetti();
+      }
+    }
+
+    function runSuspenseReveal(catId) {
+      const cat = AWARDS.find(c => c.id === catId);
+      if (!cat) return;
+      const btn = document.querySelector(`[data-reveal="${catId}"]`);
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = '🥁 Rufando tambores...';
+      }
+      playDrumroll(2.6);
+
+      const cards = Array.from(document.querySelectorAll(`#grid-${catId} .nominee-card`));
+      let step = 0;
+      const totalSteps = 14;
+      const interval = setInterval(() => {
+        cards.forEach(c => c.classList.remove('drumroll-focus'));
+        cards[step % cards.length].classList.add('drumroll-focus');
+        step++;
+        if (step >= totalSteps) {
+          clearInterval(interval);
+          cards.forEach(c => c.classList.remove('drumroll-focus'));
+          crownWinner(catId, cat.defaultWinnerIndex, true);
+        }
+      }, 185);
+    }
+
+    // =========================================================================
+    // 4. CONFETE DOURADO & PARTÍCULAS DE FUNDO
+    // =========================================================================
+    const confettiCanvas = document.getElementById('confetti-canvas');
+    const cCtx = confettiCanvas.getContext('2d');
+    let confettiPieces = [];
+
+    function resizeCanvases() {
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+      pCanvas.width = window.innerWidth;
+      pCanvas.height = window.innerHeight;
+    }
+
+    function burstConfetti() {
+      const colors = ['#fff4cc', '#f7d77e', '#d9a441', '#fbbf24', '#38bdf8', '#fb7185'];
+      for (let i = 0; i < 130; i++) {
+        confettiPieces.push({
+          x: window.innerWidth * 0.5 + (Math.random() - 0.5) * 260,
+          y: window.innerHeight * 0.35,
+          vx: (Math.random() - 0.5) * 16,
+          vy: -Math.random() * 14 - 4,
+          size: Math.random() * 8 + 4,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.25,
+          life: 1
+        });
+      }
+    }
+
+    const pCanvas = document.getElementById('particles-canvas');
+    const pCtx = pCanvas.getContext('2d');
+    const dust = Array.from({ length: 55 }, () => ({
+      x: Math.random() * window.innerWidth,
+      y: Math.random() * window.innerHeight,
+      r: Math.random() * 1.8 + 0.5,
+      vy: -Math.random() * 0.35 - 0.1,
+      alpha: Math.random() * 0.55 + 0.15
+    }));
+
+    function animateVisuals() {
+      pCtx.clearRect(0, 0, pCanvas.width, pCanvas.height);
+      pCtx.fillStyle = '#f7d77e';
+      dust.forEach(d => {
+        d.y += d.vy;
+        if (d.y < -5) { d.y = pCanvas.height + 5; d.x = Math.random() * pCanvas.width; }
+        pCtx.globalAlpha = d.alpha;
+        pCtx.beginPath();
+        pCtx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+        pCtx.fill();
+      });
+
+      cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      confettiPieces = confettiPieces.filter(p => p.life > 0.02 && p.y < confettiCanvas.height + 30);
+      confettiPieces.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.34;
+        p.vx *= 0.99;
+        p.rot += p.vrot;
+        p.life *= 0.992;
+        cCtx.save();
+        cCtx.translate(p.x, p.y);
+        cCtx.rotate(p.rot);
+        cCtx.globalAlpha = p.life;
+        cCtx.fillStyle = p.color;
+        cCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+        cCtx.restore();
+      });
+
+      requestAnimationFrame(animateVisuals);
+    }
+
+    // =========================================================================
+    // 5. EVENTOS GERAIS (LIGHTBOX, ÁUDIO RÁDIO, TELA CHEIA, ATALHOS)
+    // =========================================================================
+    document.addEventListener('click', e => {
+      const revBtn = e.target.closest('[data-reveal]');
+      if (revBtn) { runSuspenseReveal(revBtn.dataset.reveal); return; }
+
+      const rstBtn = e.target.closest('[data-reset]');
+      if (rstBtn) {
+        delete savedWinners[rstBtn.dataset.reset];
+        saveState();
+        renderAwards();
+        return;
+      }
+
+      const crownBtn = e.target.closest('[data-crown-cat]');
+      if (crownBtn) {
+        crownWinner(crownBtn.dataset.crownCat, Number(crownBtn.dataset.crownIdx), true);
+        return;
+      }
+
+      const lbTrigger = e.target.closest('[data-lightbox]');
+      if (lbTrigger) {
+        document.getElementById('lightbox-img').src = lbTrigger.dataset.lightbox;
+        document.getElementById('lightbox-title').textContent = lbTrigger.dataset.lbTitle;
+        document.getElementById('lightbox-desc').textContent = lbTrigger.dataset.lbDesc;
+        document.getElementById('lightbox').classList.add('open');
+        return;
+      }
+    });
+
+    document.getElementById('lightbox').addEventListener('click', e => {
+      if (e.target.id === 'lightbox' || e.target.id === 'lightbox-close') {
+        document.getElementById('lightbox').classList.remove('open');
+      }
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
+    });
+
+    document.getElementById('btn-sound').addEventListener('click', e => {
+      soundEnabled = !soundEnabled;
+      e.currentTarget.textContent = soundEnabled ? '🔊 Efeitos: ON' : '🔇 Efeitos: OFF';
+    });
+
+    document.getElementById('btn-fullscreen').addEventListener('click', () => {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+      else document.exitFullscreen().catch(() => {});
+    });
+
+    document.getElementById('btn-reset-all').addEventListener('click', () => {
+      savedWinners = {};
+      saveState();
+      renderAwards();
+    });
+
+    window.addEventListener('resize', resizeCanvases);
+    resizeCanvases();
+    renderMonthsChart();
+    renderMembers();
+    renderAwards();
+    animateVisuals();
+  </script>
+</body>
+</html>

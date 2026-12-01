@@ -2,7 +2,7 @@ import type { LucideIcon } from 'lucide-react';
 import {
     Pickaxe, Hammer, BookOpen, BookMarked,
     Hourglass, Gem, Shield, Map, LineChart, Clock,
-    Telescope, ScrollText, Gavel, Sparkles, PawPrint
+    Telescope, ScrollText, Gavel, Sparkles, PawPrint, Trophy
 } from 'lucide-react';
 
 export type ToolCategory = 'all' | 'crafting' | 'economy' | 'exploration' | 'community' | 'data';
@@ -36,6 +36,25 @@ export const CATEGORIES: { id: ToolCategory; label: { pt: string; en: string }; 
 
 export const ECOSYSTEM_TOOLS: ToolItem[] = [
     // ─── FEATURED / ESSENCIAIS ────────────────────────────────────────────────
+    {
+        id: 'goldfish-gala-2026',
+        title: 'Retrospectiva Goldfish 2026',
+        category: 'community',
+        icon: Trophy,
+        href: '/gala-2026/index.html',
+        accentColor: '#f59e0b',
+        glowColor: 'rgba(245, 158, 11, 0.30)',
+        borderColor: 'rgba(245, 158, 11, 0.45)',
+        featured: true,
+        isExternal: true,
+        poweredBy: 'Aliança Goldfish',
+        subtitle: { pt: 'Gala & Awards 2026', en: '2026 Alliance Retrospective' },
+        description: {
+            pt: 'Cerimônia interativa de fim de ano da Aliança Goldfish & Coastal Industries: estatísticas, Guanxi, fichas dos 14 moradores, prints épicos e 6 envelopes dourados!',
+            en: 'Interactive 2026 year-in-review ceremony for Goldfish Alliance & Coastal Industries: stats, 14 member cards, screenshots, and golden award envelopes!',
+        },
+        tags: ['retrospectiva', 'gala', 'awards', '2026', 'goldfish', 'coastal', 'premio', 'guanxi', 'prints', 'historia'],
+    },
     {
         id: 'relic-appraiser',
         title: 'Relic Appraiser',
